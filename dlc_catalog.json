@@ -1,6 +1,6 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-11-27T12:34:11+00:00",
+  "updated_at_utc": "2026-11-28T11:54:04+00:00",
   "country_code": "RU",
   "language": "russian",
   "game_count_checked": 82,
@@ -409,11 +409,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 13300,
             "initial_price": 133.0,
-            "final_price_minor_units": 13300,
-            "final_price": 133.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "133 руб."
+            "final_price_minor_units": 6600,
+            "final_price": 66.0,
+            "discount_percent": 50,
+            "formatted_initial": "133 руб.",
+            "formatted_final": "66 руб."
           },
           "store_details_available": true
         }
@@ -3475,14 +3475,15 @@
             "formatted_initial": "",
             "formatted_final": "240 руб."
           },
-          "store_details_available": true
+          "store_details_available": true,
+          "metadata_source": "previous_catalog"
         }
       ]
     },
     {
       "game_appid": 1184370,
       "game_name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 14,
       "dlc": [
         {
@@ -3713,12 +3714,13 @@
           "store_details_available": true,
           "metadata_source": "previous_catalog"
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 405640,
       "game_name": "Pony Island",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 1,
       "dlc": [
         {
@@ -3745,12 +3747,13 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 374040,
       "game_name": "Portal Knights",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 12,
       "dlc": [
         {
@@ -4011,19 +4014,21 @@
           "price": null,
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 108600,
       "game_name": "Project Zomboid",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 0,
-      "dlc": []
+      "dlc": [],
+      "dlc_data_source": "unavailable"
     },
     {
       "game_appid": 312520,
       "game_name": "Rain World",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 8,
       "dlc": [
         {
@@ -4218,7 +4223,8 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 1895880,
@@ -4231,7 +4237,7 @@
     {
       "game_appid": 2244130,
       "game_name": "Ratopia",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 1,
       "dlc": [
         {
@@ -4258,12 +4264,13 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 617290,
       "game_name": "Remnant: From the Ashes",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 2,
       "dlc": [
         {
@@ -4314,12 +4321,13 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 294100,
       "game_name": "RimWorld",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 10,
       "dlc": [
         {
@@ -4562,12 +4570,13 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 526870,
       "game_name": "Satisfactory",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 2,
       "dlc": [
         {
@@ -4608,7 +4617,8 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 1172620,
