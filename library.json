@@ -1,8 +1,8 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-11-29T12:03:41+00:00",
+  "updated_at_utc": "2026-11-30T13:51:24+00:00",
   "game_count": 82,
-  "total_playtime_hours": 1261.0,
+  "total_playtime_hours": 1262.7,
   "games": [
     {
       "appid": 1336490,
@@ -199,10 +199,10 @@
     {
       "appid": 1030300,
       "name": "Hollow Knight: Silksong",
-      "playtime_forever_minutes": 7070,
-      "playtime_forever_hours": 117.8,
-      "playtime_2weeks_minutes": 131,
-      "playtime_2weeks_hours": 2.2
+      "playtime_forever_minutes": 7174,
+      "playtime_forever_hours": 119.6,
+      "playtime_2weeks_minutes": 235,
+      "playtime_2weeks_hours": 3.9
     },
     {
       "appid": 2420110,

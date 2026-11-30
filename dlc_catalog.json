@@ -1,6 +1,6 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-11-29T12:03:41+00:00",
+  "updated_at_utc": "2026-11-30T13:51:24+00:00",
   "country_code": "RU",
   "language": "russian",
   "game_count_checked": 82,
@@ -2695,9 +2695,9 @@
           "appid": 5566040,
           "name": "inZOI: В центре внимания",
           "type": "dlc",
-          "is_free": false,
+          "is_free": true,
           "short_description": "Ваша история. Ваша сцена. Ваш путь к славе. Шагните в свет софитов и окунитесь в мир шоу-бизнеса! Станьте стажёром айдола или пройдите кастинг на роль. Создавайте концерты, снимайтесь в фильмах четырёх жанров и живите как звезда в новом блестящем городе Эвермонт.",
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566040/d8d119d7f93eb92c2c84cae61baf8e5c437a3cef/header.jpg?t=1795682363",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566040/d8d119d7f93eb92c2c84cae61baf8e5c437a3cef/header.jpg?t=1796004739",
           "release_date": {
             "coming_soon": true,
             "date": "2 дек. 2026 г."
@@ -3475,7 +3475,8 @@
             "formatted_initial": "",
             "formatted_final": "240 руб."
           },
-          "store_details_available": true
+          "store_details_available": true,
+          "metadata_source": "previous_catalog"
         }
       ]
     },
@@ -4630,7 +4631,7 @@
     {
       "game_appid": 4641700,
       "game_name": "Sill Cats ",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 8,
       "dlc": [
         {
@@ -4815,13 +4816,12 @@
           },
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 433340,
       "game_name": "Slime Rancher",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 5,
       "dlc": [
         {
@@ -4924,8 +4924,7 @@
           "price": null,
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 1657630,
