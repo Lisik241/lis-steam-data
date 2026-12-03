@@ -1,10 +1,10 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-01T21:18:08+00:00",
+  "updated_at_utc": "2026-12-03T02:29:15+00:00",
   "country_code": "RU",
   "language": "russian",
-  "game_count_checked": 82,
-  "total_dlc_count": 237,
+  "game_count_checked": 84,
+  "total_dlc_count": 240,
   "games": [
     {
       "game_appid": 1336490,
@@ -932,6 +932,13 @@
           "store_details_available": true
         }
       ]
+    },
+    {
+      "game_appid": 3687090,
+      "game_name": "Dice Hoarder",
+      "store_details_available": true,
+      "dlc_count": 0,
+      "dlc": []
     },
     {
       "game_appid": 322330,
@@ -2697,9 +2704,9 @@
           "type": "dlc",
           "is_free": true,
           "short_description": "Ваша история. Ваша сцена. Ваш путь к славе. Шагните в свет софитов и окунитесь в мир шоу-бизнеса! Станьте стажёром айдола или пройдите кастинг на роль. Создавайте концерты, снимайтесь в фильмах четырёх жанров и живите как звезда в новом блестящем городе Эвермонт.",
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566040/d8d119d7f93eb92c2c84cae61baf8e5c437a3cef/header.jpg?t=1796102566",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566040/d8d119d7f93eb92c2c84cae61baf8e5c437a3cef/header.jpg?t=1796200258",
           "release_date": {
-            "coming_soon": true,
+            "coming_soon": false,
             "date": "2 дек. 2026 г."
           },
           "price": null,
@@ -3450,7 +3457,7 @@
     {
       "game_appid": 1623730,
       "game_name": "Palworld",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 1,
       "dlc": [
         {
@@ -3478,7 +3485,8 @@
           "store_details_available": true,
           "metadata_source": "previous_catalog"
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 1184370,
@@ -4020,9 +4028,10 @@
     {
       "game_appid": 108600,
       "game_name": "Project Zomboid",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 0,
-      "dlc": []
+      "dlc": [],
+      "dlc_data_source": "unavailable"
     },
     {
       "game_appid": 312520,
@@ -4626,6 +4635,76 @@
       "dlc_count": 0,
       "dlc": [],
       "dlc_data_source": "unavailable"
+    },
+    {
+      "game_appid": 3614130,
+      "game_name": "Shelves and Sorcery: Tidy Up the Enchanted Shop",
+      "store_details_available": true,
+      "dlc_count": 3,
+      "dlc": [
+        {
+          "appid": 5343500,
+          "name": "Shelves and Sorcery - Too Many Potions!",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "You said there were too many potions. We took that as a challenge! Help an eccentric alchemist organize over 4,000 potions in The Overflowing Flask, a peculiar shop at the edge of the world. With every shelf open to any potion, organize them however you like!",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343500/a939c7c02444bbe27863d2f500aa27b5fe0c63b1/header.jpg?t=1794333675",
+          "release_date": {
+            "coming_soon": false,
+            "date": "10 ноя. 2026 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 14158,
+            "initial_price": 141.58,
+            "final_price_minor_units": 14158,
+            "final_price": 141.58,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "141,58 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 5343510,
+          "name": "Shelves and Sorcery - Too Many Weapons!",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "High above the clouds, The Ironkeep Armory houses a legendary collection of weapons gathered from across the realm. Help an eccentric lord restore order to an overwhelming arsenal of swords, axes, daggers, and more. Every weapon has its place. Can you find them all?",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343510/df499f928af735ce33870e353e665171b0898ff3/header.jpg?t=1796063491",
+          "release_date": {
+            "coming_soon": false,
+            "date": "30 ноя. 2026 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 14158,
+            "initial_price": 141.58,
+            "final_price_minor_units": 11258,
+            "final_price": 112.58,
+            "discount_percent": 20,
+            "formatted_initial": "141,58 руб.",
+            "formatted_final": "112,58 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 5056040,
+          "name": "Shelves and Sorcery: Tidy Up the Enchanted Shop Demo",
+          "type": "demo",
+          "is_free": true,
+          "short_description": "Restore order to The Hearth &amp; Barrel in the Shelves And Sorcery demo! Organize over 1,000 scattered fantasy items at your own pace, unlock Sorceries and Enchantments, and experience the magical tools and satisfying organization of the full game.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056040/3177abb9859b2bb42033a3c3ce7afd14f30bfb71/header.jpg?t=1787258139",
+          "release_date": {
+            "coming_soon": false,
+            "date": "20 авг. 2026 г."
+          },
+          "price": null,
+          "store_details_available": true
+        }
+      ]
     },
     {
       "game_appid": 4641700,
