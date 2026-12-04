@@ -2,11 +2,240 @@
   "schema_version": "0.7.0",
   "source": "GamerPower",
   "source_attribution": "Data discovery by GamerPower.com",
-  "updated_at_utc": "2026-12-01T22:44:55+00:00",
+  "updated_at_utc": "2026-12-04T01:09:20+00:00",
   "run_degraded": false,
   "source_errors": [],
-  "candidate_count": 27,
+  "candidate_count": 30,
   "items": [
+    {
+      "source": "GamerPower",
+      "source_id": 3872,
+      "title": "DUNK Playtest",
+      "source_title": "DUNK Playtest Steam Key Giveaway",
+      "type": "Early Access",
+      "platforms": "PC, Steam",
+      "description": "Claim free DUNK Closed Playtest Steam Key and join the playtest until December 6.",
+      "instructions": "1. Login into your free Alienware account and click the button to unlock your key.\r\n2. Launch the Steam client and click the Games menu option.\r\n3. Choose \"activate a Product on Steam\" to redeem your Steam key.",
+      "worth": "N/A",
+      "published_date": "2026-12-03 15:27:47",
+      "end_date": "2026-12-06 23:59:00",
+      "status": "Active",
+      "delivery": "external_steam_key",
+      "content_kind": "game_or_other",
+      "gamerpower_url": "https://www.gamerpower.com/dunk-playtest-steam-key-giveaway",
+      "key_region_status": "unknown_no_explicit_ru_block_seen",
+      "pre_filter": {
+        "rejected": true,
+        "reason": "hard_reject:playtest"
+      }
+    },
+    {
+      "source": "GamerPower",
+      "source_id": 3868,
+      "title": "3on3 FreeStyle: 10th Anniversary Memory Pack Steam",
+      "source_title": "3on3 FreeStyle: 10th Anniversary Memory Pack Steam Giveaway",
+      "type": "DLC",
+      "platforms": "PC, Steam",
+      "description": "Score 3on3 FreeStyle - 10th Anniversary Memory Pack (DLC) for free on Steam and unlock cool gear! Please note the base game 3on3 FreeStyle: Rebound (free-to-play) is required to enjoy this DLC content.",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Don´t forget to install the base game first (required).\r\n3. Download this DLC directly via Steam before the offer expires.",
+      "worth": "N/A",
+      "published_date": "2026-12-03 08:41:48",
+      "end_date": "2026-12-29 23:59:00",
+      "status": "Active",
+      "delivery": "direct_steam_store",
+      "content_kind": "unknown_dlc",
+      "gamerpower_url": "https://www.gamerpower.com/3on3-freestyle-10th-anniversary-memory-pack-steam-giveaway",
+      "key_region_status": null,
+      "pre_filter": {
+        "rejected": false,
+        "reason": null
+      },
+      "steam_match": {
+        "appid": 1292630,
+        "name": "3on3 FreeStyle: Rebound",
+        "search_match_score": 0.667,
+        "query_used": "3on3 FreeStyle",
+        "lookup_mode": "base_game_fallback",
+        "base_game_query": "3on3 FreeStyle",
+        "matched_product_role": "base_game_only"
+      },
+      "base_game": {
+        "appid": 1292630,
+        "name": "3on3 FreeStyle: Rebound",
+        "owned": false
+      },
+      "steam_ru": {
+        "checked": false,
+        "verification": "needs_review",
+        "reason": "base_game_found_but_dlc_appid_unresolved",
+        "base_game_store_metadata": {
+          "appid": 1292630,
+          "checked": true,
+          "reachable": true,
+          "verification": "reject_f2p",
+          "reason": "steam_marks_app_as_permanently_free",
+          "steam_type": "game",
+          "steam_name": "3on3 FreeStyle: Rebound",
+          "is_free": true,
+          "price_overview": {},
+          "developers": [
+            "Joycity"
+          ],
+          "publishers": [
+            "Joycity"
+          ],
+          "genres": [
+            "Action",
+            "Casual",
+            "Indie",
+            "RPG",
+            "Sports",
+            "Free To Play"
+          ],
+          "categories": [
+            "Single-player",
+            "Multi-player",
+            "PvP",
+            "Online PvP",
+            "Co-op",
+            "Online Co-op",
+            "Cross-Platform Multiplayer",
+            "Steam Achievements",
+            "Full controller support",
+            "Steam Trading Cards",
+            "In-App Purchases",
+            "DualShock Controller Support",
+            "DualShock Controller Support",
+            "Family Sharing"
+          ],
+          "short_description": "3on3 FreeStyle: Rebound allows players to Team up for fast-paced street basketball, dive into single-player Career Mode PVE, and grow your skills with dynamic gameplay and enhanced Lumen-powered visuals.",
+          "dlc": [
+            5665770,
+            5471900,
+            3774110,
+            3530620
+          ],
+          "fullgame": null
+        }
+      },
+      "dlc_gate": {
+        "eligible": null,
+        "reason": "base_game_name_mismatch",
+        "expected_base_name": "3on3 FreeStyle: Rebound (free-to-play)",
+        "resolved_base_name": "3on3 FreeStyle: Rebound"
+      },
+      "taste": {
+        "score": 0,
+        "positive_signals": [],
+        "negative_signals": [],
+        "matched_concepts": [],
+        "band": "needs_review",
+        "explanation": "base game unresolved or mismatched; taste scoring deferred; Steam/GamerPower metadata does not expose enough taste signals yet"
+      }
+    },
+    {
+      "source": "GamerPower",
+      "source_id": 3867,
+      "title": "Edge of Memories - Legacy Costume Pack Steam",
+      "source_title": "Edge of Memories - Legacy Costume Pack Steam Giveaway",
+      "type": "DLC",
+      "platforms": "PC, Steam",
+      "description": "Claim Edge of Memories - Legacy Costume Pack (DLC) for free on Steam and unlock cool outfits! Please note the base game is required to enjoy this DLC content.",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Don´t forget to install the base game first (required).\r\n3. Download this DLC directly via Steam before the offer expires.",
+      "worth": "$2.99",
+      "published_date": "2026-12-03 08:28:15",
+      "end_date": "2026-12-17 23:59:00",
+      "status": "Active",
+      "delivery": "direct_steam_store",
+      "content_kind": "unknown_dlc",
+      "gamerpower_url": "https://www.gamerpower.com/edge-of-memories-legacy-costume-pack-steam-giveaway",
+      "key_region_status": null,
+      "pre_filter": {
+        "rejected": false,
+        "reason": null
+      },
+      "steam_match": {
+        "appid": 2738170,
+        "name": "Edge of Memories",
+        "search_match_score": 1.0,
+        "query_used": "Edge of Memories",
+        "lookup_mode": "base_game_fallback",
+        "base_game_query": "Edge of Memories",
+        "matched_product_role": "base_game_only"
+      },
+      "base_game": {
+        "appid": 2738170,
+        "name": "Edge of Memories",
+        "owned": false
+      },
+      "steam_ru": {
+        "checked": false,
+        "verification": "needs_review",
+        "reason": "base_game_found_but_dlc_appid_unresolved",
+        "base_game_store_metadata": {
+          "appid": 2738170,
+          "checked": true,
+          "reachable": true,
+          "verification": "not_free_in_ru",
+          "reason": "ru_final_price:188900",
+          "steam_type": "game",
+          "steam_name": "Edge of Memories",
+          "is_free": false,
+          "price_overview": {
+            "currency": "RUB",
+            "initial": 209900,
+            "final": 188900,
+            "discount_percent": 10,
+            "initial_formatted": "2099 руб.",
+            "final_formatted": "1889 руб."
+          },
+          "developers": [
+            "Midgar Studio"
+          ],
+          "publishers": [
+            "Nacon"
+          ],
+          "genres": [
+            "RPG"
+          ],
+          "categories": [
+            "Single-player",
+            "Steam Achievements",
+            "Full controller support",
+            "Gamepad Recommended",
+            "DualShock Controller Support",
+            "DualShock Controller Support",
+            "DualSense Controller Support",
+            "DualSense Controller Support",
+            "Steam Cloud",
+            "Remote Play on TV",
+            "Family Sharing"
+          ],
+          "short_description": "The population of Avaris is ravaged by the Corrosion, a terrible affliction that mutates all it infects into grotesque abominations. Play as Eline, a young nomad, and lead fierce battles alongside your allies to save the world from extinction.",
+          "dlc": [
+            3896600,
+            3896590,
+            3896610,
+            5667340,
+            5667350
+          ],
+          "fullgame": null
+        }
+      },
+      "dlc_gate": {
+        "eligible": false,
+        "reason": "base_game_not_owned",
+        "base_appid": 2738170
+      },
+      "taste": {
+        "score": 0,
+        "positive_signals": [],
+        "negative_signals": [],
+        "matched_concepts": [],
+        "band": "skip",
+        "explanation": "base game is not owned; DLC has no current use; Steam/GamerPower metadata does not expose enough taste signals yet"
+      }
+    },
     {
       "source": "GamerPower",
       "source_id": 3819,
