@@ -1,6 +1,6 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-03T02:29:15+00:00",
+  "updated_at_utc": "2026-12-04T04:26:00+00:00",
   "country_code": "RU",
   "language": "russian",
   "game_count_checked": 84,
@@ -3457,7 +3457,7 @@
     {
       "game_appid": 1623730,
       "game_name": "Palworld",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 1,
       "dlc": [
         {
@@ -3476,17 +3476,15 @@
             "currency": "RUB",
             "initial_price_minor_units": 24000,
             "initial_price": 240.0,
-            "final_price_minor_units": 24000,
-            "final_price": 240.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "240 руб."
+            "final_price_minor_units": 16800,
+            "final_price": 168.0,
+            "discount_percent": 30,
+            "formatted_initial": "240 руб.",
+            "formatted_final": "168 руб."
           },
-          "store_details_available": true,
-          "metadata_source": "previous_catalog"
+          "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 1184370,
@@ -4028,10 +4026,9 @@
     {
       "game_appid": 108600,
       "game_name": "Project Zomboid",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 0,
-      "dlc": [],
-      "dlc_data_source": "unavailable"
+      "dlc": []
     },
     {
       "game_appid": 312520,
@@ -4639,7 +4636,7 @@
     {
       "game_appid": 3614130,
       "game_name": "Shelves and Sorcery: Tidy Up the Enchanted Shop",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 3,
       "dlc": [
         {
@@ -4704,12 +4701,13 @@
           "price": null,
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 4641700,
       "game_name": "Sill Cats ",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 8,
       "dlc": [
         {
@@ -4894,12 +4892,13 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 433340,
       "game_name": "Slime Rancher",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 5,
       "dlc": [
         {
@@ -5002,7 +5001,8 @@
           "price": null,
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 1657630,
@@ -5026,11 +5026,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 39900,
             "initial_price": 399.0,
-            "final_price_minor_units": 39900,
-            "final_price": 399.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "399 руб."
+            "final_price_minor_units": 29900,
+            "final_price": 299.0,
+            "discount_percent": 25,
+            "formatted_initial": "399 руб.",
+            "formatted_final": "299 руб."
           },
           "store_details_available": true
         },
@@ -5050,11 +5050,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 38500,
             "initial_price": 385.0,
-            "final_price_minor_units": 38500,
-            "final_price": 385.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "385 руб."
+            "final_price_minor_units": 28800,
+            "final_price": 288.0,
+            "discount_percent": 25,
+            "formatted_initial": "385 руб.",
+            "formatted_final": "288 руб."
           },
           "store_details_available": true
         }
