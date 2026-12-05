@@ -1,6 +1,6 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-04T04:26:00+00:00",
+  "updated_at_utc": "2026-12-05T12:05:38+00:00",
   "country_code": "RU",
   "language": "russian",
   "game_count_checked": 84,
@@ -3457,7 +3457,7 @@
     {
       "game_appid": 1623730,
       "game_name": "Palworld",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 1,
       "dlc": [
         {
@@ -3484,7 +3484,8 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 1184370,
@@ -4026,9 +4027,10 @@
     {
       "game_appid": 108600,
       "game_name": "Project Zomboid",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 0,
-      "dlc": []
+      "dlc": [],
+      "dlc_data_source": "unavailable"
     },
     {
       "game_appid": 312520,
@@ -4707,7 +4709,7 @@
     {
       "game_appid": 4641700,
       "game_name": "Sill Cats ",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 8,
       "dlc": [
         {
@@ -4892,13 +4894,12 @@
           },
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 433340,
       "game_name": "Slime Rancher",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 5,
       "dlc": [
         {
@@ -4931,11 +4932,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 39900,
             "initial_price": 399.0,
-            "final_price_minor_units": 39900,
-            "final_price": 399.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "399 руб."
+            "final_price_minor_units": 19900,
+            "final_price": 199.0,
+            "discount_percent": 50,
+            "formatted_initial": "399 руб.",
+            "formatted_final": "199 руб."
           },
           "store_details_available": true
         },
@@ -4955,11 +4956,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 31900,
             "initial_price": 319.0,
-            "final_price_minor_units": 31900,
-            "final_price": 319.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "319 руб."
+            "final_price_minor_units": 15900,
+            "final_price": 159.0,
+            "discount_percent": 50,
+            "formatted_initial": "319 руб.",
+            "formatted_final": "159 руб."
           },
           "store_details_available": true
         },
@@ -4979,11 +4980,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 31900,
             "initial_price": 319.0,
-            "final_price_minor_units": 31900,
-            "final_price": 319.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "319 руб."
+            "final_price_minor_units": 19100,
+            "final_price": 191.0,
+            "discount_percent": 40,
+            "formatted_initial": "319 руб.",
+            "formatted_final": "191 руб."
           },
           "store_details_available": true
         },
@@ -5001,8 +5002,7 @@
           "price": null,
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 1657630,
@@ -5207,11 +5207,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 14900,
             "initial_price": 149.0,
-            "final_price_minor_units": 14900,
-            "final_price": 149.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "149 руб."
+            "final_price_minor_units": 7400,
+            "final_price": 74.0,
+            "discount_percent": 50,
+            "formatted_initial": "149 руб.",
+            "formatted_final": "74 руб."
           },
           "store_details_available": true
         }
