@@ -1,17 +1,17 @@
 {
   "schema_version": "0.7.0",
-  "updated_at_utc": "2026-12-05T17:15:57+00:00",
+  "updated_at_utc": "2026-12-06T01:44:58+00:00",
   "run_degraded": false,
   "source_errors": [],
   "input_status": {
     "library": {
       "stale": false,
-      "age_seconds": 18619,
+      "age_seconds": 49160,
       "reason": null
     },
     "owned_dlc": {
       "stale": false,
-      "age_seconds": 18619,
+      "age_seconds": 49160,
       "reason": null
     },
     "taste_profile_loaded": true
@@ -478,17 +478,17 @@
         "checked": true,
         "reachable": true,
         "verification": "not_free_in_ru",
-        "reason": "ru_final_price:15400",
+        "reason": "ru_final_price:38500",
         "steam_type": "game",
         "steam_name": "Dwarven Realms",
         "is_free": false,
         "price_overview": {
           "currency": "RUB",
           "initial": 38500,
-          "final": 15400,
-          "discount_percent": 60,
-          "initial_formatted": "385 руб.",
-          "final_formatted": "154 руб."
+          "final": 38500,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "385 руб."
         },
         "developers": [
           "Crater Studios"
