@@ -1,8 +1,8 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-05T12:05:38+00:00",
+  "updated_at_utc": "2026-12-06T12:02:52+00:00",
   "game_count": 84,
-  "total_playtime_hours": 1270.8,
+  "total_playtime_hours": 1273.5,
   "games": [
     {
       "appid": 1336490,
@@ -129,8 +129,8 @@
       "name": "Borderlands GOTY Enhanced",
       "playtime_forever_minutes": 146,
       "playtime_forever_hours": 2.4,
-      "playtime_2weeks_minutes": 13,
-      "playtime_2weeks_hours": 0.2
+      "playtime_2weeks_minutes": 5,
+      "playtime_2weeks_hours": 0.1
     },
     {
       "appid": 261640,
@@ -159,10 +159,10 @@
     {
       "appid": 3687090,
       "name": "Dice Hoarder",
-      "playtime_forever_minutes": 371,
-      "playtime_forever_hours": 6.2,
-      "playtime_2weeks_minutes": 371,
-      "playtime_2weeks_hours": 6.2
+      "playtime_forever_minutes": 514,
+      "playtime_forever_hours": 8.6,
+      "playtime_2weeks_minutes": 514,
+      "playtime_2weeks_hours": 8.6
     },
     {
       "appid": 322330,
@@ -207,10 +207,10 @@
     {
       "appid": 1030300,
       "name": "Hollow Knight: Silksong",
-      "playtime_forever_minutes": 7221,
-      "playtime_forever_hours": 120.3,
-      "playtime_2weeks_minutes": 282,
-      "playtime_2weeks_hours": 4.7
+      "playtime_forever_minutes": 7239,
+      "playtime_forever_hours": 120.7,
+      "playtime_2weeks_minutes": 300,
+      "playtime_2weeks_hours": 5.0
     },
     {
       "appid": 2420110,

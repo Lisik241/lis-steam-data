@@ -1,6 +1,6 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-05T12:05:38+00:00",
+  "updated_at_utc": "2026-12-06T12:02:52+00:00",
   "country_code": "RU",
   "language": "russian",
   "game_count_checked": 84,
@@ -28,11 +28,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 49900,
             "initial_price": 499.0,
-            "final_price_minor_units": 32400,
-            "final_price": 324.0,
-            "discount_percent": 35,
-            "formatted_initial": "499 руб.",
-            "formatted_final": "324 руб."
+            "final_price_minor_units": 49900,
+            "final_price": 499.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "499 руб."
           },
           "store_details_available": true
         },
@@ -52,11 +52,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 49900,
             "initial_price": 499.0,
-            "final_price_minor_units": 39900,
-            "final_price": 399.0,
-            "discount_percent": 20,
-            "formatted_initial": "499 руб.",
-            "formatted_final": "399 руб."
+            "final_price_minor_units": 49900,
+            "final_price": 499.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "499 руб."
           },
           "store_details_available": true
         },
@@ -76,11 +76,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 29900,
             "initial_price": 299.0,
-            "final_price_minor_units": 23900,
-            "final_price": 239.0,
-            "discount_percent": 20,
-            "formatted_initial": "299 руб.",
-            "formatted_final": "239 руб."
+            "final_price_minor_units": 29900,
+            "final_price": 299.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "299 руб."
           },
           "store_details_available": true
         }
@@ -2492,11 +2492,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 55000,
             "initial_price": 550.0,
-            "final_price_minor_units": 55000,
-            "final_price": 550.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "550 руб."
+            "final_price_minor_units": 24700,
+            "final_price": 247.0,
+            "discount_percent": 55,
+            "formatted_initial": "550 руб.",
+            "formatted_final": "247 руб."
           },
           "store_details_available": true
         },
@@ -2516,11 +2516,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 55000,
             "initial_price": 550.0,
-            "final_price_minor_units": 55000,
-            "final_price": 550.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "550 руб."
+            "final_price_minor_units": 16500,
+            "final_price": 165.0,
+            "discount_percent": 70,
+            "formatted_initial": "550 руб.",
+            "formatted_final": "165 руб."
           },
           "store_details_available": true
         },
@@ -2540,11 +2540,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 55000,
             "initial_price": 550.0,
-            "final_price_minor_units": 55000,
-            "final_price": 550.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "550 руб."
+            "final_price_minor_units": 16500,
+            "final_price": 165.0,
+            "discount_percent": 70,
+            "formatted_initial": "550 руб.",
+            "formatted_final": "165 руб."
           },
           "store_details_available": true
         },
@@ -2564,11 +2564,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 55000,
             "initial_price": 550.0,
-            "final_price_minor_units": 55000,
-            "final_price": 550.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "550 руб."
+            "final_price_minor_units": 16500,
+            "final_price": 165.0,
+            "discount_percent": 70,
+            "formatted_initial": "550 руб.",
+            "formatted_final": "165 руб."
           },
           "store_details_available": true
         },
@@ -2588,11 +2588,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 20000,
             "initial_price": 200.0,
-            "final_price_minor_units": 20000,
-            "final_price": 200.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "200 руб."
+            "final_price_minor_units": 10000,
+            "final_price": 100.0,
+            "discount_percent": 50,
+            "formatted_initial": "200 руб.",
+            "formatted_final": "100 руб."
           },
           "store_details_available": true
         },
@@ -2612,11 +2612,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 55000,
             "initial_price": 550.0,
-            "final_price_minor_units": 55000,
-            "final_price": 550.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "550 руб."
+            "final_price_minor_units": 16500,
+            "final_price": 165.0,
+            "discount_percent": 70,
+            "formatted_initial": "550 руб.",
+            "formatted_final": "165 руб."
           },
           "store_details_available": true
         },
@@ -2636,11 +2636,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 20000,
             "initial_price": 200.0,
-            "final_price_minor_units": 20000,
-            "final_price": 200.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "200 руб."
+            "final_price_minor_units": 14000,
+            "final_price": 140.0,
+            "discount_percent": 30,
+            "formatted_initial": "200 руб.",
+            "formatted_final": "140 руб."
           },
           "store_details_available": true
         }
@@ -4027,10 +4027,9 @@
     {
       "game_appid": 108600,
       "game_name": "Project Zomboid",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 0,
-      "dlc": [],
-      "dlc_data_source": "unavailable"
+      "dlc": []
     },
     {
       "game_appid": 312520,
@@ -4638,7 +4637,7 @@
     {
       "game_appid": 3614130,
       "game_name": "Shelves and Sorcery: Tidy Up the Enchanted Shop",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 3,
       "dlc": [
         {
@@ -4703,8 +4702,7 @@
           "price": null,
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 4641700,
