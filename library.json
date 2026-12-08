@@ -1,8 +1,8 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-07T13:39:15+00:00",
+  "updated_at_utc": "2026-12-08T14:34:28+00:00",
   "game_count": 85,
-  "total_playtime_hours": 1279.7,
+  "total_playtime_hours": 1280.8,
   "games": [
     {
       "appid": 1336490,
@@ -375,10 +375,10 @@
     {
       "appid": 1623730,
       "name": "Palworld",
-      "playtime_forever_minutes": 2001,
-      "playtime_forever_hours": 33.4,
-      "playtime_2weeks_minutes": 0,
-      "playtime_2weeks_hours": 0.0
+      "playtime_forever_minutes": 2061,
+      "playtime_forever_hours": 34.4,
+      "playtime_2weeks_minutes": 60,
+      "playtime_2weeks_hours": 1.0
     },
     {
       "appid": 1184370,
@@ -407,10 +407,10 @@
     {
       "appid": 108600,
       "name": "Project Zomboid",
-      "playtime_forever_minutes": 5405,
-      "playtime_forever_hours": 90.1,
-      "playtime_2weeks_minutes": 27,
-      "playtime_2weeks_hours": 0.5
+      "playtime_forever_minutes": 5415,
+      "playtime_forever_hours": 90.2,
+      "playtime_2weeks_minutes": 36,
+      "playtime_2weeks_hours": 0.6
     },
     {
       "appid": 312520,
