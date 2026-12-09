@@ -1,6 +1,6 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-08T14:34:28+00:00",
+  "updated_at_utc": "2026-12-09T16:54:29+00:00",
   "country_code": "RU",
   "language": "russian",
   "game_count_checked": 85,
@@ -737,7 +737,7 @@
           "type": "dlc",
           "is_free": false,
           "short_description": "Primal Craft - дополнение, которое отправляет вас в затерянный мир джунглей, скрытый в жерле потухшего вулкана. Это приквел к истории гномов: технологии еще не достигли мастерства, и вам предстоит пройти путь от примитивных орудий из костей и шкур динозавров через медь и бронзу к первым металлам.",
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527640/43830ef5c629d42389ae38c52c9405af0688ee60/header.jpg?t=1796722438",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527640/43830ef5c629d42389ae38c52c9405af0688ee60/header.jpg?t=1796807630",
           "release_date": {
             "coming_soon": true,
             "date": "Декабрь 2026"
@@ -3464,14 +3464,15 @@
     {
       "game_appid": 12710,
       "game_name": "Overlord: Raising Hell",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 0,
-      "dlc": []
+      "dlc": [],
+      "dlc_data_source": "unavailable"
     },
     {
       "game_appid": 1623730,
       "game_name": "Palworld",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 1,
       "dlc": [
         {
@@ -3499,7 +3500,8 @@
           "store_details_available": true,
           "metadata_source": "previous_catalog"
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 1184370,
@@ -4041,10 +4043,9 @@
     {
       "game_appid": 108600,
       "game_name": "Project Zomboid",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 0,
-      "dlc": [],
-      "dlc_data_source": "unavailable"
+      "dlc": []
     },
     {
       "game_appid": 312520,
@@ -4348,7 +4349,7 @@
     {
       "game_appid": 294100,
       "game_name": "RimWorld",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 10,
       "dlc": [
         {
@@ -4591,13 +4592,12 @@
           },
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 526870,
       "game_name": "Satisfactory",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 2,
       "dlc": [
         {
@@ -4630,24 +4630,22 @@
             "currency": "RUB",
             "initial_price_minor_units": 32000,
             "initial_price": 320.0,
-            "final_price_minor_units": 32000,
-            "final_price": 320.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "320 руб."
+            "final_price_minor_units": 22400,
+            "final_price": 224.0,
+            "discount_percent": 30,
+            "formatted_initial": "320 руб.",
+            "formatted_final": "224 руб."
           },
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 5279840,
       "game_name": "SCRAPSCRAP",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 0,
-      "dlc": [],
-      "dlc_data_source": "unavailable"
+      "dlc": []
     },
     {
       "game_appid": 1172620,
@@ -5687,11 +5685,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 59000,
             "initial_price": 590.0,
-            "final_price_minor_units": 47200,
-            "final_price": 472.0,
-            "discount_percent": 20,
-            "formatted_initial": "590 руб.",
-            "formatted_final": "472 руб."
+            "final_price_minor_units": 59000,
+            "final_price": 590.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "590 руб."
           },
           "store_details_available": true
         },
@@ -5711,11 +5709,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 46500,
             "initial_price": 465.0,
-            "final_price_minor_units": 37200,
-            "final_price": 372.0,
-            "discount_percent": 20,
-            "formatted_initial": "465 руб.",
-            "formatted_final": "372 руб."
+            "final_price_minor_units": 46500,
+            "final_price": 465.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "465 руб."
           },
           "store_details_available": true
         }
@@ -5727,42 +5725,6 @@
       "store_details_available": true,
       "dlc_count": 10,
       "dlc": [
-        {
-          "appid": 4735380,
-          "name": "App 4735380",
-          "type": null,
-          "is_free": null,
-          "short_description": null,
-          "header_image": null,
-          "release_date": null,
-          "price": null,
-          "store_details_available": false,
-          "metadata_source": "previous_catalog"
-        },
-        {
-          "appid": 4735390,
-          "name": "App 4735390",
-          "type": null,
-          "is_free": null,
-          "short_description": null,
-          "header_image": null,
-          "release_date": null,
-          "price": null,
-          "store_details_available": false,
-          "metadata_source": "previous_catalog"
-        },
-        {
-          "appid": 4735400,
-          "name": "App 4735400",
-          "type": null,
-          "is_free": null,
-          "short_description": null,
-          "header_image": null,
-          "release_date": null,
-          "price": null,
-          "store_details_available": false,
-          "metadata_source": "previous_catalog"
-        },
         {
           "appid": 4735410,
           "name": "App 4735410",
@@ -5800,52 +5762,81 @@
           "metadata_source": "previous_catalog"
         },
         {
-          "appid": 5131880,
-          "name": "App 5131880",
+          "appid": 5487220,
+          "name": "App 5487220",
           "type": null,
           "is_free": null,
           "short_description": null,
           "header_image": null,
           "release_date": null,
           "price": null,
-          "store_details_available": false,
-          "metadata_source": "previous_catalog"
+          "store_details_available": false
         },
         {
-          "appid": 5131890,
-          "name": "App 5131890",
+          "appid": 5487230,
+          "name": "App 5487230",
           "type": null,
           "is_free": null,
           "short_description": null,
           "header_image": null,
           "release_date": null,
           "price": null,
-          "store_details_available": false,
-          "metadata_source": "previous_catalog"
+          "store_details_available": false
         },
         {
-          "appid": 5131900,
-          "name": "App 5131900",
+          "appid": 5487240,
+          "name": "App 5487240",
           "type": null,
           "is_free": null,
           "short_description": null,
           "header_image": null,
           "release_date": null,
           "price": null,
-          "store_details_available": false,
-          "metadata_source": "previous_catalog"
+          "store_details_available": false
         },
         {
-          "appid": 5131910,
-          "name": "App 5131910",
+          "appid": 5487250,
+          "name": "App 5487250",
           "type": null,
           "is_free": null,
           "short_description": null,
           "header_image": null,
           "release_date": null,
           "price": null,
-          "store_details_available": false,
-          "metadata_source": "previous_catalog"
+          "store_details_available": false
+        },
+        {
+          "appid": 5487320,
+          "name": "App 5487320",
+          "type": null,
+          "is_free": null,
+          "short_description": null,
+          "header_image": null,
+          "release_date": null,
+          "price": null,
+          "store_details_available": false
+        },
+        {
+          "appid": 5487330,
+          "name": "App 5487330",
+          "type": null,
+          "is_free": null,
+          "short_description": null,
+          "header_image": null,
+          "release_date": null,
+          "price": null,
+          "store_details_available": false
+        },
+        {
+          "appid": 5487340,
+          "name": "App 5487340",
+          "type": null,
+          "is_free": null,
+          "short_description": null,
+          "header_image": null,
+          "release_date": null,
+          "price": null,
+          "store_details_available": false
         }
       ]
     },
