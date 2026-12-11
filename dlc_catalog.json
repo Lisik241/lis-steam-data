@@ -1,6 +1,6 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-10T18:24:39+00:00",
+  "updated_at_utc": "2026-12-11T19:43:22+00:00",
   "country_code": "RU",
   "language": "russian",
   "game_count_checked": 85,
@@ -409,11 +409,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 13300,
             "initial_price": 133.0,
-            "final_price_minor_units": 6600,
-            "final_price": 66.0,
-            "discount_percent": 50,
-            "formatted_initial": "133 руб.",
-            "formatted_final": "66 руб."
+            "final_price_minor_units": 13300,
+            "final_price": 133.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "133 руб."
           },
           "store_details_available": true
         }
@@ -436,7 +436,7 @@
     },
     {
       "game_appid": 409720,
-      "game_name": "BioShock 2 Remastered",
+      "game_name": "BioShock 2: Legacy Edition",
       "store_details_available": false,
       "dlc_count": 0,
       "dlc": [],
@@ -444,7 +444,7 @@
     },
     {
       "game_appid": 8870,
-      "game_name": "BioShock Infinite",
+      "game_name": "BioShock Infinite: Legacy Edition",
       "store_details_available": false,
       "dlc_count": 0,
       "dlc": [],
@@ -452,7 +452,7 @@
     },
     {
       "game_appid": 409710,
-      "game_name": "BioShock Remastered",
+      "game_name": "BioShock: Legacy Edition",
       "store_details_available": false,
       "dlc_count": 0,
       "dlc": [],
@@ -3474,9 +3474,10 @@
     {
       "game_appid": 12710,
       "game_name": "Overlord: Raising Hell",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 0,
-      "dlc": []
+      "dlc": [],
+      "dlc_data_source": "unavailable"
     },
     {
       "game_appid": 1623730,
