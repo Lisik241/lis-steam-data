@@ -1,7 +1,7 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-11T19:43:22+00:00",
-  "catalog_updated_at_utc": "2026-12-11T19:43:22+00:00",
+  "updated_at_utc": "2026-12-12T18:24:01+00:00",
+  "catalog_updated_at_utc": "2026-12-12T18:24:01+00:00",
   "policy": {
     "new_dlc_status": "unknown",
     "paid_non_game_content": "Do not recommend paid cosmetics, music, artbooks, or bonus materials; alert only when free."
@@ -9,9 +9,27 @@
   "totals": {
     "owned": 0,
     "not_owned": 0,
-    "unknown": 241
+    "unknown": 244
   },
   "games": [
+    {
+      "game_appid": 5189500,
+      "game_name": "A Place for Every Potion",
+      "known_dlc_count": 1,
+      "owned_count": 0,
+      "not_owned_count": 0,
+      "unknown_count": 1,
+      "dlc": [
+        {
+          "appid": 5247530,
+          "name": "A Place for Every Potion Demo",
+          "type": "demo",
+          "is_free": true,
+          "status": "unknown",
+          "status_source": "new_dlc"
+        }
+      ]
+    },
     {
       "game_appid": 1336490,
       "game_name": "Against the Storm",
@@ -1717,6 +1735,15 @@
       ]
     },
     {
+      "game_appid": 5066090,
+      "game_name": "Piece and Quiet: A Stained Glass Restoration",
+      "known_dlc_count": 0,
+      "owned_count": 0,
+      "not_owned_count": 0,
+      "unknown_count": 0,
+      "dlc": []
+    },
+    {
       "game_appid": 405640,
       "game_name": "Pony Island",
       "known_dlc_count": 1,
@@ -2063,6 +2090,32 @@
           "is_free": false,
           "status": "unknown",
           "status_source": "preserved"
+        }
+      ]
+    },
+    {
+      "game_appid": 5061290,
+      "game_name": "Roll for Order: Sort Every Set!",
+      "known_dlc_count": 2,
+      "owned_count": 0,
+      "not_owned_count": 0,
+      "unknown_count": 2,
+      "dlc": [
+        {
+          "appid": 5187630,
+          "name": "Roll for Order: Sort Every Set! Demo",
+          "type": "demo",
+          "is_free": true,
+          "status": "unknown",
+          "status_source": "new_dlc"
+        },
+        {
+          "appid": 5183340,
+          "name": "Roll for Order: Sort Every Set! Playtest",
+          "type": "game",
+          "is_free": false,
+          "status": "unknown",
+          "status_source": "new_dlc"
         }
       ]
     },
