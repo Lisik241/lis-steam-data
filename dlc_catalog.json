@@ -1,6 +1,6 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-13T17:54:02+00:00",
+  "updated_at_utc": "2026-12-14T19:28:33+00:00",
   "country_code": "RU",
   "language": "russian",
   "game_count_checked": 88,
@@ -2398,11 +2398,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 13300,
             "initial_price": 133.0,
-            "final_price_minor_units": 6600,
-            "final_price": 66.0,
-            "discount_percent": 50,
-            "formatted_initial": "133 руб.",
-            "formatted_final": "66 руб."
+            "final_price_minor_units": 13300,
+            "final_price": 133.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "133 руб."
           },
           "store_details_available": true
         },
@@ -2422,11 +2422,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 24900,
             "initial_price": 249.0,
-            "final_price_minor_units": 12400,
-            "final_price": 124.0,
-            "discount_percent": 50,
-            "formatted_initial": "249 руб.",
-            "formatted_final": "124 руб."
+            "final_price_minor_units": 24900,
+            "final_price": 249.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "249 руб."
           },
           "store_details_available": true
         }
@@ -2454,11 +2454,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 46000,
             "initial_price": 460.0,
-            "final_price_minor_units": 34500,
-            "final_price": 345.0,
-            "discount_percent": 25,
-            "formatted_initial": "460 руб.",
-            "formatted_final": "345 руб."
+            "final_price_minor_units": 46000,
+            "final_price": 460.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "460 руб."
           },
           "store_details_available": true
         }
@@ -2957,11 +2957,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 38900,
             "initial_price": 389.0,
-            "final_price_minor_units": 31100,
-            "final_price": 311.0,
-            "discount_percent": 20,
-            "formatted_initial": "389 руб.",
-            "formatted_final": "311 руб."
+            "final_price_minor_units": 38900,
+            "final_price": 389.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "389 руб."
           },
           "store_details_available": true
         },
@@ -2981,11 +2981,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 27900,
             "initial_price": 279.0,
-            "final_price_minor_units": 22300,
-            "final_price": 223.0,
-            "discount_percent": 20,
-            "formatted_initial": "279 руб.",
-            "formatted_final": "223 руб."
+            "final_price_minor_units": 27900,
+            "final_price": 279.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "279 руб."
           },
           "store_details_available": true
         },
@@ -3005,11 +3005,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 38900,
             "initial_price": 389.0,
-            "final_price_minor_units": 31100,
-            "final_price": 311.0,
-            "discount_percent": 20,
-            "formatted_initial": "389 руб.",
-            "formatted_final": "311 руб."
+            "final_price_minor_units": 38900,
+            "final_price": 389.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "389 руб."
           },
           "store_details_available": true
         },
@@ -3029,11 +3029,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 13300,
             "initial_price": 133.0,
-            "final_price_minor_units": 10600,
-            "final_price": 106.0,
-            "discount_percent": 20,
-            "formatted_initial": "133 руб.",
-            "formatted_final": "106 руб."
+            "final_price_minor_units": 13300,
+            "final_price": 133.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "133 руб."
           },
           "store_details_available": true
         },
@@ -3053,11 +3053,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 27900,
             "initial_price": 279.0,
-            "final_price_minor_units": 22300,
-            "final_price": 223.0,
-            "discount_percent": 20,
-            "formatted_initial": "279 руб.",
-            "formatted_final": "223 руб."
+            "final_price_minor_units": 27900,
+            "final_price": 279.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "279 руб."
           },
           "store_details_available": true
         },
@@ -3077,11 +3077,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 27900,
             "initial_price": 279.0,
-            "final_price_minor_units": 22300,
-            "final_price": 223.0,
-            "discount_percent": 20,
-            "formatted_initial": "279 руб.",
-            "formatted_final": "223 руб."
+            "final_price_minor_units": 27900,
+            "final_price": 279.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "279 руб."
           },
           "store_details_available": true
         },
@@ -3101,11 +3101,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 27900,
             "initial_price": 279.0,
-            "final_price_minor_units": 22300,
-            "final_price": 223.0,
-            "discount_percent": 20,
-            "formatted_initial": "279 руб.",
-            "formatted_final": "223 руб."
+            "final_price_minor_units": 27900,
+            "final_price": 279.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "279 руб."
           },
           "store_details_available": true
         },
@@ -3125,11 +3125,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 27900,
             "initial_price": 279.0,
-            "final_price_minor_units": 22300,
-            "final_price": 223.0,
-            "discount_percent": 20,
-            "formatted_initial": "279 руб.",
-            "formatted_final": "223 руб."
+            "final_price_minor_units": 27900,
+            "final_price": 279.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "279 руб."
           },
           "store_details_available": true
         },
@@ -3149,11 +3149,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 27900,
             "initial_price": 279.0,
-            "final_price_minor_units": 22300,
-            "final_price": 223.0,
-            "discount_percent": 20,
-            "formatted_initial": "279 руб.",
-            "formatted_final": "223 руб."
+            "final_price_minor_units": 27900,
+            "final_price": 279.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "279 руб."
           },
           "store_details_available": true
         },
@@ -3173,11 +3173,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 27900,
             "initial_price": 279.0,
-            "final_price_minor_units": 22300,
-            "final_price": 223.0,
-            "discount_percent": 20,
-            "formatted_initial": "279 руб.",
-            "formatted_final": "223 руб."
+            "final_price_minor_units": 27900,
+            "final_price": 279.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "279 руб."
           },
           "store_details_available": true
         },
@@ -3197,11 +3197,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 22900,
             "initial_price": 229.0,
-            "final_price_minor_units": 18300,
-            "final_price": 183.0,
-            "discount_percent": 20,
-            "formatted_initial": "229 руб.",
-            "formatted_final": "183 руб."
+            "final_price_minor_units": 22900,
+            "final_price": 229.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "229 руб."
           },
           "store_details_available": true
         },
@@ -3221,11 +3221,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 22900,
             "initial_price": 229.0,
-            "final_price_minor_units": 18300,
-            "final_price": 183.0,
-            "discount_percent": 20,
-            "formatted_initial": "229 руб.",
-            "formatted_final": "183 руб."
+            "final_price_minor_units": 22900,
+            "final_price": 229.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "229 руб."
           },
           "store_details_available": true
         },
@@ -3245,11 +3245,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 22900,
             "initial_price": 229.0,
-            "final_price_minor_units": 18300,
-            "final_price": 183.0,
-            "discount_percent": 20,
-            "formatted_initial": "229 руб.",
-            "formatted_final": "183 руб."
+            "final_price_minor_units": 22900,
+            "final_price": 229.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "229 руб."
           },
           "store_details_available": true
         },
@@ -3269,11 +3269,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 22900,
             "initial_price": 229.0,
-            "final_price_minor_units": 18300,
-            "final_price": 183.0,
-            "discount_percent": 20,
-            "formatted_initial": "229 руб.",
-            "formatted_final": "183 руб."
+            "final_price_minor_units": 22900,
+            "final_price": 229.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "229 руб."
           },
           "store_details_available": true
         },
@@ -3293,11 +3293,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 16900,
             "initial_price": 169.0,
-            "final_price_minor_units": 13500,
-            "final_price": 135.0,
-            "discount_percent": 20,
-            "formatted_initial": "169 руб.",
-            "formatted_final": "135 руб."
+            "final_price_minor_units": 16900,
+            "final_price": 169.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "169 руб."
           },
           "store_details_available": true
         }
@@ -3504,7 +3504,7 @@
     {
       "game_appid": 1623730,
       "game_name": "Palworld",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 1,
       "dlc": [
         {
@@ -3532,8 +3532,7 @@
           "store_details_available": true,
           "metadata_source": "previous_catalog"
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 1184370,
@@ -3783,7 +3782,7 @@
     {
       "game_appid": 405640,
       "game_name": "Pony Island",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 1,
       "dlc": [
         {
@@ -3810,13 +3809,12 @@
           },
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 374040,
       "game_name": "Portal Knights",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 12,
       "dlc": [
         {
@@ -3835,11 +3833,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 7900,
             "initial_price": 79.0,
-            "final_price_minor_units": 3900,
-            "final_price": 39.0,
-            "discount_percent": 51,
-            "formatted_initial": "79 руб.",
-            "formatted_final": "39 руб."
+            "final_price_minor_units": 7900,
+            "final_price": 79.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "79 руб."
           },
           "store_details_available": true
         },
@@ -3873,11 +3871,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 8200,
             "initial_price": 82.0,
-            "final_price_minor_units": 4100,
-            "final_price": 41.0,
-            "discount_percent": 50,
-            "formatted_initial": "82 руб.",
-            "formatted_final": "41 руб."
+            "final_price_minor_units": 8200,
+            "final_price": 82.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "82 руб."
           },
           "store_details_available": true
         },
@@ -3897,11 +3895,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 8200,
             "initial_price": 82.0,
-            "final_price_minor_units": 4100,
-            "final_price": 41.0,
-            "discount_percent": 50,
-            "formatted_initial": "82 руб.",
-            "formatted_final": "41 руб."
+            "final_price_minor_units": 8200,
+            "final_price": 82.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "82 руб."
           },
           "store_details_available": true
         },
@@ -3921,11 +3919,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 25900,
             "initial_price": 259.0,
-            "final_price_minor_units": 12900,
-            "final_price": 129.0,
-            "discount_percent": 50,
-            "formatted_initial": "259 руб.",
-            "formatted_final": "129 руб."
+            "final_price_minor_units": 25900,
+            "final_price": 259.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "259 руб."
           },
           "store_details_available": true
         },
@@ -3945,11 +3943,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 25900,
             "initial_price": 259.0,
-            "final_price_minor_units": 12900,
-            "final_price": 129.0,
-            "discount_percent": 50,
-            "formatted_initial": "259 руб.",
-            "formatted_final": "129 руб."
+            "final_price_minor_units": 25900,
+            "final_price": 259.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "259 руб."
           },
           "store_details_available": true
         },
@@ -3969,11 +3967,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 7900,
             "initial_price": 79.0,
-            "final_price_minor_units": 3900,
-            "final_price": 39.0,
-            "discount_percent": 51,
-            "formatted_initial": "79 руб.",
-            "formatted_final": "39 руб."
+            "final_price_minor_units": 7900,
+            "final_price": 79.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "79 руб."
           },
           "store_details_available": true
         },
@@ -4007,11 +4005,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 9900,
             "initial_price": 99.0,
-            "final_price_minor_units": 4900,
-            "final_price": 49.0,
-            "discount_percent": 51,
-            "formatted_initial": "99 руб.",
-            "formatted_final": "49 руб."
+            "final_price_minor_units": 9900,
+            "final_price": 99.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "99 руб."
           },
           "store_details_available": true
         },
@@ -4031,11 +4029,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 7900,
             "initial_price": 79.0,
-            "final_price_minor_units": 3900,
-            "final_price": 39.0,
-            "discount_percent": 51,
-            "formatted_initial": "79 руб.",
-            "formatted_final": "39 руб."
+            "final_price_minor_units": 7900,
+            "final_price": 79.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "79 руб."
           },
           "store_details_available": true
         },
@@ -4055,11 +4053,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 7900,
             "initial_price": 79.0,
-            "final_price_minor_units": 3900,
-            "final_price": 39.0,
-            "discount_percent": 51,
-            "formatted_initial": "79 руб.",
-            "formatted_final": "39 руб."
+            "final_price_minor_units": 7900,
+            "final_price": 79.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "79 руб."
           },
           "store_details_available": true
         },
@@ -4077,21 +4075,19 @@
           "price": null,
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 108600,
       "game_name": "Project Zomboid",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 0,
-      "dlc": [],
-      "dlc_data_source": "unavailable"
+      "dlc": []
     },
     {
       "game_appid": 312520,
       "game_name": "Rain World",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 8,
       "dlc": [
         {
@@ -4110,11 +4106,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 24900,
             "initial_price": 249.0,
-            "final_price_minor_units": 24900,
-            "final_price": 249.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "249 руб."
+            "final_price_minor_units": 11200,
+            "final_price": 112.0,
+            "discount_percent": 55,
+            "formatted_initial": "249 руб.",
+            "formatted_final": "112 руб."
           },
           "store_details_available": true
         },
@@ -4134,11 +4130,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 23900,
             "initial_price": 239.0,
-            "final_price_minor_units": 23900,
-            "final_price": 239.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "239 руб."
+            "final_price_minor_units": 19100,
+            "final_price": 191.0,
+            "discount_percent": 20,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "191 руб."
           },
           "store_details_available": true
         },
@@ -4158,11 +4154,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 42400,
             "initial_price": 424.0,
-            "final_price_minor_units": 42400,
-            "final_price": 424.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "424 руб."
+            "final_price_minor_units": 33900,
+            "final_price": 339.0,
+            "discount_percent": 20,
+            "formatted_initial": "424 руб.",
+            "formatted_final": "339 руб."
           },
           "store_details_available": true
         },
@@ -4182,11 +4178,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 42400,
             "initial_price": 424.0,
-            "final_price_minor_units": 42400,
-            "final_price": 424.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "424 руб."
+            "final_price_minor_units": 33900,
+            "final_price": 339.0,
+            "discount_percent": 20,
+            "formatted_initial": "424 руб.",
+            "formatted_final": "339 руб."
           },
           "store_details_available": true
         },
@@ -4206,11 +4202,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 55000,
             "initial_price": 550.0,
-            "final_price_minor_units": 55000,
-            "final_price": 550.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "550 руб."
+            "final_price_minor_units": 35700,
+            "final_price": 357.0,
+            "discount_percent": 35,
+            "formatted_initial": "550 руб.",
+            "formatted_final": "357 руб."
           },
           "store_details_available": true
         },
@@ -4230,11 +4226,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 38500,
             "initial_price": 385.0,
-            "final_price_minor_units": 38500,
-            "final_price": 385.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "385 руб."
+            "final_price_minor_units": 25000,
+            "final_price": 250.0,
+            "discount_percent": 35,
+            "formatted_initial": "385 руб.",
+            "formatted_final": "250 руб."
           },
           "store_details_available": true
         },
@@ -4254,11 +4250,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 55000,
             "initial_price": 550.0,
-            "final_price_minor_units": 55000,
-            "final_price": 550.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "550 руб."
+            "final_price_minor_units": 44000,
+            "final_price": 440.0,
+            "discount_percent": 20,
+            "formatted_initial": "550 руб.",
+            "formatted_final": "440 руб."
           },
           "store_details_available": true
         },
@@ -4278,16 +4274,15 @@
             "currency": "RUB",
             "initial_price_minor_units": 38500,
             "initial_price": 385.0,
-            "final_price_minor_units": 38500,
-            "final_price": 385.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "385 руб."
+            "final_price_minor_units": 30800,
+            "final_price": 308.0,
+            "discount_percent": 20,
+            "formatted_initial": "385 руб.",
+            "formatted_final": "308 руб."
           },
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 1895880,
@@ -4300,7 +4295,7 @@
     {
       "game_appid": 2244130,
       "game_name": "Ratopia",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 1,
       "dlc": [
         {
@@ -4327,8 +4322,7 @@
           },
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 617290,
@@ -4777,11 +4771,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 14158,
             "initial_price": 141.58,
-            "final_price_minor_units": 11258,
-            "final_price": 112.58,
-            "discount_percent": 20,
-            "formatted_initial": "141,58 руб.",
-            "formatted_final": "112,58 руб."
+            "final_price_minor_units": 14158,
+            "final_price": 141.58,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "141,58 руб."
           },
           "store_details_available": true
         },
@@ -5302,11 +5296,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 14900,
             "initial_price": 149.0,
-            "final_price_minor_units": 7400,
-            "final_price": 74.0,
-            "discount_percent": 50,
-            "formatted_initial": "149 руб.",
-            "formatted_final": "74 руб."
+            "final_price_minor_units": 14900,
+            "final_price": 149.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "149 руб."
           },
           "store_details_available": true
         }
