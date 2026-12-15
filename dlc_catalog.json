@@ -1,6 +1,6 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-14T19:28:33+00:00",
+  "updated_at_utc": "2026-12-15T23:17:43+00:00",
   "country_code": "RU",
   "language": "russian",
   "game_count_checked": 88,
@@ -1958,7 +1958,7 @@
           "type": "dlc",
           "is_free": false,
           "short_description": "This Chest contains the playable character, Wortox: The Soul Starved, Wilson's Survivor skin set, Wendy's Roseate skin set with Abigail's Roseate item skin, Webber's Farmspider skin set, Warly's Snowfallen skin set, the Baroque Birdcage, the Terracotta Cooking Pot, and the Yawny Jammies Ensemble.",
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4211520/01c0cf190d121022247f84c55e66ae231f9b6d78/header.jpg?t=1789589480",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4211520/7149da995dfa8296557568799af34b60cdca3634/header.jpg?t=1797369252",
           "release_date": {
             "coming_soon": false,
             "date": "18 дек. 2025 г."
@@ -3504,7 +3504,7 @@
     {
       "game_appid": 1623730,
       "game_name": "Palworld",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 1,
       "dlc": [
         {
@@ -3532,7 +3532,8 @@
           "store_details_available": true,
           "metadata_source": "previous_catalog"
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 1184370,
@@ -3782,7 +3783,7 @@
     {
       "game_appid": 405640,
       "game_name": "Pony Island",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 1,
       "dlc": [
         {
@@ -3809,12 +3810,13 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 374040,
       "game_name": "Portal Knights",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 12,
       "dlc": [
         {
@@ -4075,19 +4077,21 @@
           "price": null,
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 108600,
       "game_name": "Project Zomboid",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 0,
-      "dlc": []
+      "dlc": [],
+      "dlc_data_source": "unavailable"
     },
     {
       "game_appid": 312520,
       "game_name": "Rain World",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 8,
       "dlc": [
         {
@@ -4282,7 +4286,8 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 1895880,
@@ -4295,7 +4300,7 @@
     {
       "game_appid": 2244130,
       "game_name": "Ratopia",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 1,
       "dlc": [
         {
@@ -4322,12 +4327,13 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 617290,
       "game_name": "Remnant: From the Ashes",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 2,
       "dlc": [
         {
@@ -4378,7 +4384,8 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 294100,
