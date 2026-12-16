@@ -1,10 +1,10 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-15T23:17:43+00:00",
+  "updated_at_utc": "2026-12-16T14:29:42+00:00",
   "country_code": "RU",
   "language": "russian",
   "game_count_checked": 88,
-  "total_dlc_count": 244,
+  "total_dlc_count": 245,
   "games": [
     {
       "game_appid": 5189500,
@@ -4300,7 +4300,7 @@
     {
       "game_appid": 2244130,
       "game_name": "Ratopia",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 1,
       "dlc": [
         {
@@ -4327,13 +4327,12 @@
           },
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 617290,
       "game_name": "Remnant: From the Ashes",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 2,
       "dlc": [
         {
@@ -4384,8 +4383,7 @@
           },
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 294100,
@@ -4806,7 +4804,7 @@
       "game_appid": 4641700,
       "game_name": "Sill Cats ",
       "store_details_available": true,
-      "dlc_count": 8,
+      "dlc_count": 9,
       "dlc": [
         {
           "appid": 4824710,
@@ -4988,6 +4986,20 @@
             "formatted_initial": "",
             "formatted_final": "51 руб."
           },
+          "store_details_available": true
+        },
+        {
+          "appid": 5501120,
+          "name": "Sill Cats - Рождественский набор",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Четыре рождественские кошки в костюмах Санта-Клауса. Выходит в декабре 2026. Добавьте в список желаемого, чтобы получить уведомление о выходе. Требуется базовое приложение (бесплатно).",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501120/be45b827a5df945b952cabaac78267f58ca44d70/header.jpg?t=1797386951",
+          "release_date": {
+            "coming_soon": true,
+            "date": "Декабрь 2026"
+          },
+          "price": null,
           "store_details_available": true
         }
       ]

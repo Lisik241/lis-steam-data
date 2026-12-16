@@ -1,7 +1,7 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-15T23:17:43+00:00",
-  "catalog_updated_at_utc": "2026-12-15T23:17:43+00:00",
+  "updated_at_utc": "2026-12-16T14:29:42+00:00",
+  "catalog_updated_at_utc": "2026-12-16T14:29:42+00:00",
   "policy": {
     "new_dlc_status": "unknown",
     "paid_non_game_content": "Do not recommend paid cosmetics, music, artbooks, or bonus materials; alert only when free."
@@ -9,7 +9,7 @@
   "totals": {
     "owned": 0,
     "not_owned": 0,
-    "unknown": 244
+    "unknown": 245
   },
   "games": [
     {
@@ -2200,10 +2200,10 @@
     {
       "game_appid": 4641700,
       "game_name": "Sill Cats ",
-      "known_dlc_count": 8,
+      "known_dlc_count": 9,
       "owned_count": 0,
       "not_owned_count": 0,
-      "unknown_count": 8,
+      "unknown_count": 9,
       "dlc": [
         {
           "appid": 4824710,
@@ -2268,6 +2268,14 @@
           "is_free": false,
           "status": "unknown",
           "status_source": "preserved"
+        },
+        {
+          "appid": 5501120,
+          "name": "Sill Cats - Рождественский набор",
+          "type": "dlc",
+          "is_free": false,
+          "status": "unknown",
+          "status_source": "new_dlc"
         }
       ]
     },
