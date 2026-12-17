@@ -1,6 +1,6 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-16T14:29:42+00:00",
+  "updated_at_utc": "2026-12-17T09:58:06+00:00",
   "country_code": "RU",
   "language": "russian",
   "game_count_checked": 88,
@@ -769,11 +769,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 36000,
             "initial_price": 360.0,
-            "final_price_minor_units": 30600,
-            "final_price": 306.0,
-            "discount_percent": 15,
-            "formatted_initial": "360 руб.",
-            "formatted_final": "306 руб."
+            "final_price_minor_units": 36000,
+            "final_price": 360.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "360 руб."
           },
           "store_details_available": true
         },
@@ -1502,7 +1502,7 @@
           "type": "dlc",
           "is_free": false,
           "short_description": "This Merrymaker Chest contains the complete survivors Merrymaker series. Contains skins for: Maxwell, Wes, Wigfrid, Winona, Woodie, and WX-78.",
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205500/header.jpg?t=1789589091",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205500/06c423b4108c3881b414fe4fd0dbd9a5fa2508f4/header.jpg?t=1797466277",
           "release_date": {
             "coming_soon": false,
             "date": "12 дек. 2019 г."
@@ -1526,7 +1526,7 @@
           "type": "dlc",
           "is_free": false,
           "short_description": "This Merrymaker Chest contains the second addition to the Merrymaker skin series. Contains skins for: Wilson, Willow, Wormwood, Wurt, Wanda, and Wickerbottom.",
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836630/header.jpg?t=1789589094",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836630/f365bcfa2b5602d064b6eadaa21e83447c49d15a/header.jpg?t=1797466448",
           "release_date": {
             "coming_soon": false,
             "date": "16 дек. 2021 г."
@@ -1718,7 +1718,7 @@
           "type": "dlc",
           "is_free": false,
           "short_description": "This Snowfallen Chest contains skins for: Wilson, Willow, Wolfgang, Wendy, Webber, and Wickerbottom.",
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/987340/header.jpg?t=1789589310",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/987340/b8f9462e02108cd973abd8ce4ea292c226fb7961/header.jpg?t=1797465630",
           "release_date": {
             "coming_soon": false,
             "date": "6 дек. 2018 г."
@@ -1742,7 +1742,7 @@
           "type": "dlc",
           "is_free": false,
           "short_description": "This Snowfallen Chest contains skins for: Walter, Warly, Wortox, WX-78, and Winona.",
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1485060/header.jpg?t=1789589347",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1485060/9aa0b712e83866937fdd7465043b66dc796c3ef9/header.jpg?t=1797465856",
           "release_date": {
             "coming_soon": false,
             "date": "3 дек. 2020 г."
@@ -1766,7 +1766,7 @@
           "type": "dlc",
           "is_free": false,
           "short_description": "This Snowfallen Chest contains skins for: Woodie, Wes, Maxwell, Wigfrid, Wormwood, Wurt, and Wanda.",
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236180/header.jpg?t=1789589333",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236180/ce2b519bac29694d9e069f1215356496438c8034/header.jpg?t=1797466026",
           "release_date": {
             "coming_soon": false,
             "date": "8 дек. 2022 г."
@@ -1958,7 +1958,7 @@
           "type": "dlc",
           "is_free": false,
           "short_description": "This Chest contains the playable character, Wortox: The Soul Starved, Wilson's Survivor skin set, Wendy's Roseate skin set with Abigail's Roseate item skin, Webber's Farmspider skin set, Warly's Snowfallen skin set, the Baroque Birdcage, the Terracotta Cooking Pot, and the Yawny Jammies Ensemble.",
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4211520/7149da995dfa8296557568799af34b60cdca3634/header.jpg?t=1797369252",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4211520/d768577e734e2976e829af62796447343ea36e8e/header.jpg?t=1797465173",
           "release_date": {
             "coming_soon": false,
             "date": "18 дек. 2025 г."
@@ -2054,7 +2054,7 @@
           "type": "dlc",
           "is_free": false,
           "short_description": "This deluxe wardrobe contains Walter's complete set of Guest of Honor, Survivor, and Boy Detective skin items.",
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338540/header.jpg?t=1789589651",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338540/8e3ff7ccda5a35bac7c3803f66d9747234e7ab10/header.jpg?t=1797465274",
           "release_date": {
             "coming_soon": false,
             "date": "15 июн. 2020 г."
@@ -4300,7 +4300,7 @@
     {
       "game_appid": 2244130,
       "game_name": "Ratopia",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 1,
       "dlc": [
         {
@@ -4327,12 +4327,13 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 617290,
       "game_name": "Remnant: From the Ashes",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 2,
       "dlc": [
         {
@@ -4383,12 +4384,13 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 294100,
       "game_name": "RimWorld",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 10,
       "dlc": [
         {
@@ -4631,7 +4633,8 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 5061290,
@@ -4993,13 +4996,23 @@
           "name": "Sill Cats - Рождественский набор",
           "type": "dlc",
           "is_free": false,
-          "short_description": "Четыре рождественские кошки в костюмах Санта-Клауса. Выходит в декабре 2026. Добавьте в список желаемого, чтобы получить уведомление о выходе. Требуется базовое приложение (бесплатно).",
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501120/be45b827a5df945b952cabaac78267f58ca44d70/header.jpg?t=1797386951",
+          "short_description": "Набор из четырёх кошек, нарядившихся в костюмы Санта-Клауса. Встречайте Рождество вместе с кошками!",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501120/be45b827a5df945b952cabaac78267f58ca44d70/header.jpg?t=1797441037",
           "release_date": {
-            "coming_soon": true,
-            "date": "Декабрь 2026"
+            "coming_soon": false,
+            "date": "16 дек. 2026 г."
           },
-          "price": null,
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 13000,
+            "initial_price": 130.0,
+            "final_price_minor_units": 13000,
+            "final_price": 130.0,
+            "discount_percent": 0,
+            "formatted_initial": "",
+            "formatted_final": "130 руб."
+          },
           "store_details_available": true
         }
       ]
