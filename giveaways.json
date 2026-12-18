@@ -2,11 +2,33 @@
   "schema_version": "0.7.0",
   "source": "GamerPower",
   "source_attribution": "Data discovery by GamerPower.com",
-  "updated_at_utc": "2026-12-17T20:36:38+00:00",
+  "updated_at_utc": "2026-12-18T05:31:39+00:00",
   "run_degraded": false,
   "source_errors": [],
-  "candidate_count": 29,
+  "candidate_count": 30,
   "items": [
+    {
+      "source": "GamerPower",
+      "source_id": 3893,
+      "title": "Nightholme Playtest",
+      "source_title": "Nightholme Playtest (Steam) Key Giveaway",
+      "type": "Early Access",
+      "platforms": "PC, Steam",
+      "description": "Wraithford is calling, Grimrunners! Nightholme playtest keys are free on Alienware Arena while keys last, giving you access to the first closed playtest running December 17-20. Hunt alone or in duos in this 12-player third-person PvEvP extraction game from Studio Ellipsis.",
+      "instructions": "1. Open the Nightholme Playtest Key Giveaway page on Alienware Arena.\r\n2. Log in or create an Alienware Arena account.\r\n3. Click \"GET KEY\" to get your Steam playtest key.\r\n4. Activate the key on Steam and join the playtest before December 20!",
+      "worth": "N/A",
+      "published_date": "2026-12-17 22:08:41",
+      "end_date": "2026-12-20 23:59:00",
+      "status": "Active",
+      "delivery": "direct_or_unknown",
+      "content_kind": "game_or_other",
+      "gamerpower_url": "https://www.gamerpower.com/nightholme-playtest-steam-key-giveaway",
+      "key_region_status": null,
+      "pre_filter": {
+        "rejected": true,
+        "reason": "hard_reject:playtest"
+      }
+    },
     {
       "source": "GamerPower",
       "source_id": 3892,
