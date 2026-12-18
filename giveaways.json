@@ -2,11 +2,197 @@
   "schema_version": "0.7.0",
   "source": "GamerPower",
   "source_attribution": "Data discovery by GamerPower.com",
-  "updated_at_utc": "2026-12-18T15:04:21+00:00",
+  "updated_at_utc": "2026-12-18T20:34:51+00:00",
   "run_degraded": false,
   "source_errors": [],
-  "candidate_count": 31,
+  "candidate_count": 33,
   "items": [
+    {
+      "source": "GamerPower",
+      "source_id": 3897,
+      "title": "HITMAN WOA: The Undying Pack",
+      "source_title": "HITMAN WOA: The Undying Pack (Steam) Giveaway",
+      "type": "DLC",
+      "platforms": "PC, Steam",
+      "description": "Agent 47 has a new contract, and it costs nothing. The Undying Pack (DLC) for HITMAN World of Assassination is free to keep on Steam until December 19. Unlock cosmetics inspired by The Undying Elusive Target and permanent access to The Oroborous, a three-level Arcade contract. Base game required.",
+      "instructions": "1. Open The Undying Pack page on Steam.\r\n2. Sign in to your Steam account.\r\n3. Click \"Add to Account\" to claim it for free (base game required).\r\n4. Make sure to claim it before December 19, 2026!",
+      "worth": "$4.99",
+      "published_date": "2026-12-18 13:07:39",
+      "end_date": "2026-12-19 23:59:00",
+      "status": "Active",
+      "delivery": "direct_or_unknown",
+      "content_kind": "cosmetic_or_promo_dlc",
+      "gamerpower_url": "https://www.gamerpower.com/hitman-woa-the-undying-pack-steam-giveaway",
+      "key_region_status": null,
+      "pre_filter": {
+        "rejected": false,
+        "reason": null
+      },
+      "steam_match": null,
+      "rejected_steam_match": {
+        "appid": 2184791,
+        "name": "HITMAN WOA - Makeshift Pack",
+        "search_match_score": 0.5,
+        "query_used": "HITMAN WOA",
+        "lookup_mode": "base_game_fallback",
+        "base_game_query": "HITMAN WOA",
+        "matched_product_role": "rejected_parent_mismatch"
+      },
+      "steam_ru": {
+        "checked": false,
+        "verification": "needs_review",
+        "reason": "base_game_name_mismatch",
+        "rejected_product_metadata": {
+          "appid": 2184791,
+          "checked": true,
+          "reachable": true,
+          "verification": "needs_review",
+          "reason": "no_ru_price_overview_or_nonstandard_offer",
+          "steam_type": "dlc",
+          "steam_name": "HITMAN WOA - Makeshift Pack",
+          "is_free": false,
+          "price_overview": {},
+          "developers": [
+            "IO Interactive A/S"
+          ],
+          "publishers": [
+            "IO Interactive A/S"
+          ],
+          "genres": [
+            "Action",
+            "Adventure"
+          ],
+          "categories": [
+            "Single-player",
+            "Downloadable Content",
+            "Steam Achievements",
+            "Full controller support",
+            "DualShock Controller Support",
+            "DualShock Controller Support",
+            "DualSense Controller Support",
+            "DualSense Controller Support",
+            "Steam Cloud",
+            "Family Sharing"
+          ],
+          "short_description": "Express your style with the Makeshift Pack.",
+          "dlc": [],
+          "fullgame": {
+            "appid": "1659040",
+            "name": "HITMAN World of Assassination"
+          }
+        }
+      },
+      "dlc_gate": {
+        "eligible": null,
+        "reason": "base_game_name_mismatch",
+        "expected_base_name": "HITMAN WOA",
+        "resolved_base_name": "HITMAN World of Assassination",
+        "resolved_base_appid": "1659040"
+      },
+      "taste": {
+        "score": 0,
+        "positive_signals": [],
+        "negative_signals": [],
+        "matched_concepts": [],
+        "band": "needs_review",
+        "explanation": "base game unresolved or mismatched; taste scoring deferred; permanent bonus/cosmetic DLC; surface only when base game is owned; Steam/GamerPower metadata does not expose enough taste signals yet"
+      }
+    },
+    {
+      "source": "GamerPower",
+      "source_id": 3896,
+      "title": "Vampire Party",
+      "source_title": "Vampire Party (Steam) Giveaway",
+      "type": "Game",
+      "platforms": "PC, Steam",
+      "description": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
+      "instructions": "1. Open the Vampire Party page on Steam.\r\n2. Sign in to your Steam account.\r\n3. Click \"Add to Account\" to claim it for free.\r\n4. Make sure to claim it before December 20, 2026!",
+      "worth": "$1.99",
+      "published_date": "2026-12-18 12:18:18",
+      "end_date": "2026-12-20 23:59:00",
+      "status": "Active",
+      "delivery": "direct_or_unknown",
+      "content_kind": "game_or_other",
+      "gamerpower_url": "https://www.gamerpower.com/vampire-party-steam-giveaway",
+      "key_region_status": null,
+      "pre_filter": {
+        "rejected": false,
+        "reason": null
+      },
+      "steam_match": {
+        "appid": 5711280,
+        "name": "Vampire Party",
+        "search_match_score": 1.0,
+        "query_used": "Vampire Party",
+        "lookup_mode": "candidate_title_variants",
+        "matched_product_role": "candidate_product"
+      },
+      "steam_ru": {
+        "appid": 5711280,
+        "checked": true,
+        "reachable": true,
+        "verification": "strong_keep_forever_candidate",
+        "reason": "paid_app_at_100_percent_discount_in_ru",
+        "steam_type": "game",
+        "steam_name": "Vampire Party",
+        "is_free": true,
+        "price_overview": {
+          "currency": "RUB",
+          "initial": 6400,
+          "final": 6400,
+          "discount_percent": 100,
+          "initial_formatted": "64 руб.",
+          "final_formatted": "Free"
+        },
+        "developers": [
+          "poncle"
+        ],
+        "publishers": [
+          "poncle"
+        ],
+        "genres": [
+          "Action",
+          "Casual"
+        ],
+        "categories": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Gamepad Recommended",
+          "Keyboard Only Option",
+          "#category_playable_at_your_own_pace",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ],
+        "short_description": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+        "dlc": [],
+        "fullgame": null
+      },
+      "taste": {
+        "score": 0,
+        "positive_signals": [],
+        "negative_signals": [],
+        "matched_concepts": [],
+        "band": "conditional",
+        "explanation": "Steam/GamerPower metadata does not expose enough taste signals yet"
+      }
+    },
     {
       "source": "GamerPower",
       "source_id": 2994,
