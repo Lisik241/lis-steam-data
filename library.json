@@ -1,8 +1,8 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-17T09:58:06+00:00",
+  "updated_at_utc": "2026-12-18T09:44:18+00:00",
   "game_count": 88,
-  "total_playtime_hours": 1294.7,
+  "total_playtime_hours": 1295.0,
   "games": [
     {
       "appid": 5189500,
@@ -169,8 +169,8 @@
       "name": "Dice Hoarder",
       "playtime_forever_minutes": 514,
       "playtime_forever_hours": 8.6,
-      "playtime_2weeks_minutes": 514,
-      "playtime_2weeks_hours": 8.6
+      "playtime_2weeks_minutes": 453,
+      "playtime_2weeks_hours": 7.5
     },
     {
       "appid": 322330,
@@ -399,10 +399,10 @@
     {
       "appid": 5066090,
       "name": "Piece and Quiet: A Stained Glass Restoration",
-      "playtime_forever_minutes": 112,
-      "playtime_forever_hours": 1.9,
-      "playtime_2weeks_minutes": 112,
-      "playtime_2weeks_hours": 1.9
+      "playtime_forever_minutes": 135,
+      "playtime_forever_hours": 2.2,
+      "playtime_2weeks_minutes": 135,
+      "playtime_2weeks_hours": 2.2
     },
     {
       "appid": 405640,

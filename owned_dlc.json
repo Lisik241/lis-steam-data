@@ -1,7 +1,7 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-17T09:58:06+00:00",
-  "catalog_updated_at_utc": "2026-12-17T09:58:06+00:00",
+  "updated_at_utc": "2026-12-18T09:44:18+00:00",
+  "catalog_updated_at_utc": "2026-12-18T09:44:18+00:00",
   "policy": {
     "new_dlc_status": "unknown",
     "paid_non_game_content": "Do not recommend paid cosmetics, music, artbooks, or bonus materials; alert only when free."
@@ -9,7 +9,7 @@
   "totals": {
     "owned": 0,
     "not_owned": 0,
-    "unknown": 245
+    "unknown": 246
   },
   "games": [
     {
@@ -547,10 +547,10 @@
     {
       "game_appid": 322330,
       "game_name": "Don't Starve Together",
-      "known_dlc_count": 49,
+      "known_dlc_count": 50,
       "owned_count": 0,
       "not_owned_count": 0,
-      "unknown_count": 49,
+      "unknown_count": 50,
       "dlc": [
         {
           "appid": 981700,
@@ -879,6 +879,14 @@
           "is_free": false,
           "status": "unknown",
           "status_source": "preserved"
+        },
+        {
+          "appid": 5664010,
+          "name": "Don't Starve Together: Starter Pack 2027",
+          "type": "dlc",
+          "is_free": false,
+          "status": "unknown",
+          "status_source": "new_dlc"
         },
         {
           "appid": 2058281,
