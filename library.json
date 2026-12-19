@@ -1,8 +1,8 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-18T09:44:18+00:00",
-  "game_count": 88,
-  "total_playtime_hours": 1295.0,
+  "updated_at_utc": "2026-12-19T09:19:57+00:00",
+  "game_count": 90,
+  "total_playtime_hours": 1302.0,
   "games": [
     {
       "appid": 5189500,
@@ -25,6 +25,14 @@
       "name": "Alchemy Factory",
       "playtime_forever_minutes": 852,
       "playtime_forever_hours": 14.2,
+      "playtime_2weeks_minutes": 0,
+      "playtime_2weeks_hours": 0.0
+    },
+    {
+      "appid": 19680,
+      "name": "Alice: Madness Returns",
+      "playtime_forever_minutes": 0,
+      "playtime_forever_hours": 0.0,
       "playtime_2weeks_minutes": 0,
       "playtime_2weeks_hours": 0.0
     },
@@ -62,7 +70,7 @@
     },
     {
       "appid": 7670,
-      "name": "BioShock",
+      "name": "BioShock (2007)",
       "playtime_forever_minutes": 0,
       "playtime_forever_hours": 0.0,
       "playtime_2weeks_minutes": 0,
@@ -78,7 +86,7 @@
     },
     {
       "appid": 409720,
-      "name": "BioShock 2: Legacy Edition",
+      "name": "BioShock 2 Remastered",
       "playtime_forever_minutes": 0,
       "playtime_forever_hours": 0.0,
       "playtime_2weeks_minutes": 0,
@@ -86,7 +94,7 @@
     },
     {
       "appid": 8870,
-      "name": "BioShock Infinite: Legacy Edition",
+      "name": "BioShock Infinite",
       "playtime_forever_minutes": 0,
       "playtime_forever_hours": 0.0,
       "playtime_2weeks_minutes": 0,
@@ -94,7 +102,7 @@
     },
     {
       "appid": 409710,
-      "name": "BioShock: Legacy Edition",
+      "name": "BioShock Remastered",
       "playtime_forever_minutes": 575,
       "playtime_forever_hours": 9.6,
       "playtime_2weeks_minutes": 0,
@@ -169,8 +177,8 @@
       "name": "Dice Hoarder",
       "playtime_forever_minutes": 514,
       "playtime_forever_hours": 8.6,
-      "playtime_2weeks_minutes": 453,
-      "playtime_2weeks_hours": 7.5
+      "playtime_2weeks_minutes": 223,
+      "playtime_2weeks_hours": 3.7
     },
     {
       "appid": 322330,
@@ -215,10 +223,10 @@
     {
       "appid": 1030300,
       "name": "Hollow Knight: Silksong",
-      "playtime_forever_minutes": 7239,
-      "playtime_forever_hours": 120.7,
-      "playtime_2weeks_minutes": 17,
-      "playtime_2weeks_hours": 0.3
+      "playtime_forever_minutes": 7329,
+      "playtime_forever_hours": 122.2,
+      "playtime_2weeks_minutes": 107,
+      "playtime_2weeks_hours": 1.8
     },
     {
       "appid": 2420110,
@@ -383,16 +391,24 @@
     {
       "appid": 1623730,
       "name": "Palworld",
-      "playtime_forever_minutes": 2465,
-      "playtime_forever_hours": 41.1,
-      "playtime_2weeks_minutes": 463,
-      "playtime_2weeks_hours": 7.7
+      "playtime_forever_minutes": 2796,
+      "playtime_forever_hours": 46.6,
+      "playtime_2weeks_minutes": 794,
+      "playtime_2weeks_hours": 13.2
     },
     {
       "appid": 1184370,
       "name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
       "playtime_forever_minutes": 315,
       "playtime_forever_hours": 5.2,
+      "playtime_2weeks_minutes": 0,
+      "playtime_2weeks_hours": 0.0
+    },
+    {
+      "appid": 218620,
+      "name": "PAYDAY 2",
+      "playtime_forever_minutes": 0,
+      "playtime_forever_hours": 0.0,
       "playtime_2weeks_minutes": 0,
       "playtime_2weeks_hours": 0.0
     },

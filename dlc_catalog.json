@@ -1,9 +1,9 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-18T09:44:18+00:00",
+  "updated_at_utc": "2026-12-19T09:19:57+00:00",
   "country_code": "RU",
   "language": "russian",
-  "game_count_checked": 88,
+  "game_count_checked": 90,
   "total_dlc_count": 246,
   "games": [
     {
@@ -114,6 +114,14 @@
       "store_details_available": true,
       "dlc_count": 0,
       "dlc": []
+    },
+    {
+      "game_appid": 19680,
+      "game_name": "Alice: Madness Returns",
+      "store_details_available": false,
+      "dlc_count": 0,
+      "dlc": [],
+      "dlc_data_source": "unavailable"
     },
     {
       "game_appid": 346110,
@@ -443,7 +451,7 @@
     },
     {
       "game_appid": 7670,
-      "game_name": "BioShock",
+      "game_name": "BioShock (2007)",
       "store_details_available": true,
       "dlc_count": 0,
       "dlc": []
@@ -458,7 +466,7 @@
     },
     {
       "game_appid": 409720,
-      "game_name": "BioShock 2: Legacy Edition",
+      "game_name": "BioShock 2 Remastered",
       "store_details_available": false,
       "dlc_count": 0,
       "dlc": [],
@@ -466,7 +474,7 @@
     },
     {
       "game_appid": 8870,
-      "game_name": "BioShock Infinite: Legacy Edition",
+      "game_name": "BioShock Infinite",
       "store_details_available": false,
       "dlc_count": 0,
       "dlc": [],
@@ -474,7 +482,7 @@
     },
     {
       "game_appid": 409710,
-      "game_name": "BioShock: Legacy Edition",
+      "game_name": "BioShock Remastered",
       "store_details_available": false,
       "dlc_count": 0,
       "dlc": [],
@@ -3797,6 +3805,14 @@
       "dlc_data_source": "previous_catalog"
     },
     {
+      "game_appid": 218620,
+      "game_name": "PAYDAY 2",
+      "store_details_available": false,
+      "dlc_count": 0,
+      "dlc": [],
+      "dlc_data_source": "unavailable"
+    },
+    {
       "game_appid": 5066090,
       "game_name": "Piece and Quiet: A Stained Glass Restoration",
       "store_details_available": false,
@@ -4324,7 +4340,7 @@
     {
       "game_appid": 2244130,
       "game_name": "Ratopia",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 1,
       "dlc": [
         {
@@ -4343,21 +4359,20 @@
             "currency": "RUB",
             "initial_price_minor_units": 24000,
             "initial_price": 240.0,
-            "final_price_minor_units": 24000,
-            "final_price": 240.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "240 руб."
+            "final_price_minor_units": 18000,
+            "final_price": 180.0,
+            "discount_percent": 25,
+            "formatted_initial": "240 руб.",
+            "formatted_final": "180 руб."
           },
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 617290,
       "game_name": "Remnant: From the Ashes",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 2,
       "dlc": [
         {
@@ -4408,8 +4423,7 @@
           },
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 294100,
