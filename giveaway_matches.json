@@ -1,17 +1,17 @@
 {
   "schema_version": "0.7.0",
-  "updated_at_utc": "2026-12-19T19:51:47+00:00",
+  "updated_at_utc": "2026-12-19T23:08:10+00:00",
   "run_degraded": false,
   "source_errors": [],
   "input_status": {
     "library": {
       "stale": false,
-      "age_seconds": 37910,
+      "age_seconds": 49693,
       "reason": null
     },
     "owned_dlc": {
       "stale": false,
-      "age_seconds": 37910,
+      "age_seconds": 49693,
       "reason": null
     },
     "taste_profile_loaded": true
