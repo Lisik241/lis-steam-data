@@ -1,6 +1,6 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-19T09:19:57+00:00",
+  "updated_at_utc": "2026-12-20T09:28:41+00:00",
   "country_code": "RU",
   "language": "russian",
   "game_count_checked": 90,
@@ -4340,7 +4340,7 @@
     {
       "game_appid": 2244130,
       "game_name": "Ratopia",
-      "store_details_available": true,
+      "store_details_available": false,
       "dlc_count": 1,
       "dlc": [
         {
@@ -4367,7 +4367,8 @@
           },
           "store_details_available": true
         }
-      ]
+      ],
+      "dlc_data_source": "previous_catalog"
     },
     {
       "game_appid": 617290,
