@@ -1,128 +1,33 @@
 {
   "schema_version": "0.7.0",
-  "updated_at_utc": "2026-12-20T14:37:16+00:00",
+  "updated_at_utc": "2026-12-20T20:08:07+00:00",
   "run_degraded": false,
   "source_errors": [],
   "input_status": {
     "library": {
       "stale": false,
-      "age_seconds": 18515,
+      "age_seconds": 38366,
       "reason": null
     },
     "owned_dlc": {
       "stale": false,
-      "age_seconds": 18515,
+      "age_seconds": 38366,
       "reason": null
     },
     "taste_profile_loaded": true
   },
   "region": "RU",
-  "match_count": 16,
+  "match_count": 15,
   "bands": {
     "must_claim": 0,
     "likely_match": 0,
-    "conditional": 1,
+    "conditional": 0,
     "family_only": 0,
     "needs_review": 6,
     "low_priority": 1,
     "skip": 8
   },
   "items": [
-    {
-      "source": "GamerPower",
-      "source_id": 3896,
-      "title": "Vampire Party",
-      "source_title": "Vampire Party (Steam) Giveaway",
-      "type": "Game",
-      "platforms": "PC, Steam",
-      "description": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
-      "instructions": "1. Open the Vampire Party page on Steam.\r\n2. Sign in to your Steam account.\r\n3. Click \"Add to Account\" to claim it for free.\r\n4. Make sure to claim it before December 20, 2026!",
-      "worth": "$1.99",
-      "published_date": "2026-12-18 12:18:18",
-      "end_date": "2026-12-20 23:59:00",
-      "status": "Active",
-      "delivery": "direct_or_unknown",
-      "content_kind": "game_or_other",
-      "gamerpower_url": "https://www.gamerpower.com/vampire-party-steam-giveaway",
-      "key_region_status": null,
-      "pre_filter": {
-        "rejected": false,
-        "reason": null
-      },
-      "steam_match": {
-        "appid": 5711280,
-        "name": "Vampire Party",
-        "search_match_score": 1.0,
-        "query_used": "Vampire Party",
-        "lookup_mode": "candidate_title_variants",
-        "matched_product_role": "candidate_product"
-      },
-      "steam_ru": {
-        "appid": 5711280,
-        "checked": true,
-        "reachable": true,
-        "verification": "strong_keep_forever_candidate",
-        "reason": "paid_app_at_100_percent_discount_in_ru",
-        "steam_type": "game",
-        "steam_name": "Vampire Party",
-        "is_free": true,
-        "price_overview": {
-          "currency": "RUB",
-          "initial": 6400,
-          "final": 6400,
-          "discount_percent": 100,
-          "initial_formatted": "64 руб.",
-          "final_formatted": "Free"
-        },
-        "developers": [
-          "poncle"
-        ],
-        "publishers": [
-          "poncle"
-        ],
-        "genres": [
-          "Action",
-          "Casual"
-        ],
-        "categories": [
-          "Single-player",
-          "Multi-player",
-          "PvP",
-          "Online PvP",
-          "Shared/Split Screen PvP",
-          "Co-op",
-          "Online Co-op",
-          "Shared/Split Screen Co-op",
-          "Shared/Split Screen",
-          "Steam Achievements",
-          "Full controller support",
-          "Custom Volume Controls",
-          "Adjustable Difficulty",
-          "Gamepad Recommended",
-          "Keyboard Only Option",
-          "#category_playable_at_your_own_pace",
-          "Playable without Timed Input",
-          "DualShock Controller Support",
-          "DualShock Controller Support",
-          "DualSense Controller Support",
-          "DualSense Controller Support",
-          "Steam Cloud",
-          "Remote Play Together",
-          "Family Sharing"
-        ],
-        "short_description": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
-        "dlc": [],
-        "fullgame": null
-      },
-      "taste": {
-        "score": 0,
-        "positive_signals": [],
-        "negative_signals": [],
-        "matched_concepts": [],
-        "band": "conditional",
-        "explanation": "Steam/GamerPower metadata does not expose enough taste signals yet"
-      }
-    },
     {
       "source": "GamerPower",
       "source_id": 3868,
