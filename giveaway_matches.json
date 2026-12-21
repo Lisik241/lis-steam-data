@@ -1,33 +1,73 @@
 {
   "schema_version": "0.7.0",
-  "updated_at_utc": "2026-12-21T05:49:32+00:00",
+  "updated_at_utc": "2026-12-21T17:57:25+00:00",
   "run_degraded": false,
   "source_errors": [],
   "input_status": {
     "library": {
       "stale": false,
-      "age_seconds": 73251,
+      "age_seconds": 25978,
       "reason": null
     },
     "owned_dlc": {
       "stale": false,
-      "age_seconds": 73251,
+      "age_seconds": 25978,
       "reason": null
     },
     "taste_profile_loaded": true
   },
   "region": "RU",
-  "match_count": 15,
+  "match_count": 16,
   "bands": {
     "must_claim": 0,
     "likely_match": 0,
     "conditional": 0,
     "family_only": 0,
-    "needs_review": 6,
+    "needs_review": 7,
     "low_priority": 1,
     "skip": 8
   },
   "items": [
+    {
+      "source": "GamerPower",
+      "source_id": 3903,
+      "title": "Avatar Legends: Tagah Character Pack (Steam) DLC",
+      "source_title": "Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway",
+      "type": "DLC",
+      "platforms": "PC, Steam",
+      "description": "A new airbender just dropped into the roster. The Tagah Character Pack (DLC) for Avatar Legends: The Fighting Game is free on Steam until December 27, and claiming it now keeps him forever. Tagah is a powerhouse who commands the skies with long-forgotten airbending techniques, and the pack also includes 10 alternate colors and a unique HUD. Base game required.",
+      "instructions": "1. Open the Tagah Character Pack page on Steam.\r\n2. Sign in to your Steam account.\r\n3. Click \"Add to Library\" / \"Download\" to claim it free.\r\n4. Make sure to claim it before December 27, 2026!",
+      "worth": "$6.99",
+      "published_date": "2026-12-21 12:39:16",
+      "end_date": "2026-12-27 23:59:00",
+      "status": "Active",
+      "delivery": "direct_or_unknown",
+      "content_kind": "gameplay_dlc",
+      "gamerpower_url": "https://www.gamerpower.com/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
+      "key_region_status": null,
+      "pre_filter": {
+        "rejected": false,
+        "reason": null
+      },
+      "steam_match": null,
+      "steam_ru": {
+        "checked": false,
+        "verification": "needs_review",
+        "reason": "no_confident_steam_appid_match"
+      },
+      "dlc_gate": {
+        "eligible": null,
+        "reason": "base_game_unresolved"
+      },
+      "taste": {
+        "score": 0,
+        "positive_signals": [],
+        "negative_signals": [],
+        "matched_concepts": [],
+        "band": "needs_review",
+        "explanation": "base game unresolved or mismatched; taste scoring deferred; gameplay DLC rather than promo/account reward; Steam/GamerPower metadata does not expose enough taste signals yet"
+      }
+    },
     {
       "source": "GamerPower",
       "source_id": 3868,
