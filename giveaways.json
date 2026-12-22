@@ -2,11 +2,55 @@
   "schema_version": "0.7.0",
   "source": "GamerPower",
   "source_attribution": "Data discovery by GamerPower.com",
-  "updated_at_utc": "2026-12-21T17:57:25+00:00",
+  "updated_at_utc": "2026-12-22T11:42:49+00:00",
   "run_degraded": false,
   "source_errors": [],
-  "candidate_count": 30,
+  "candidate_count": 32,
   "items": [
+    {
+      "source": "GamerPower",
+      "source_id": 3905,
+      "title": "Teach My Little Sister How To Drive Playtest",
+      "source_title": "Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway",
+      "type": "Early Access",
+      "platforms": "PC, Steam",
+      "description": "Alienware Arena is giving away free Steam keys for the multiplayer playtest of Teach My Little Sister How To Drive, a chaotic sim where you're trapped in the passenger seat. The playtest ends December 31.",
+      "instructions": "1. Open the giveaway page on Alienware Arena.\r\n2. Create or log in to your Alienware Arena account.\r\n3. Click \"GET KEY\" to get your Steam playtest key.\r\n4. Activate the key on Steam before December 31, 2026!",
+      "worth": "N/A",
+      "published_date": "2026-12-21 22:20:21",
+      "end_date": "2026-12-31 23:59:00",
+      "status": "Active",
+      "delivery": "external_steam_key",
+      "content_kind": "game_or_other",
+      "gamerpower_url": "https://www.gamerpower.com/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway",
+      "key_region_status": "unknown_no_explicit_ru_block_seen",
+      "pre_filter": {
+        "rejected": true,
+        "reason": "hard_reject:playtest"
+      }
+    },
+    {
+      "source": "GamerPower",
+      "source_id": 3904,
+      "title": "Let My Family In Playtest",
+      "source_title": "Let My Family In Playtest (Steam) Key Giveaway",
+      "type": "Early Access",
+      "platforms": "PC, Steam",
+      "description": "Family comes first, but should they come in? Alienware Arena is giving away free Steam playtest keys for Let My Family In, a bunker gatekeeper simulator set during an impending nuclear collapse. Investigate desperate survivors, decide who deserves entry, and build a colony that can survive for generations. Keys are limited, so grab one while they last.",
+      "instructions": "1. Open the giveaway page on Alienware Arena.\r\n2. Create or log in to your Alienware Arena account.\r\n3. Click \"GET KEY\" to get your Steam playtest key.\r\n4. Activate the key on Steam via Games > Activate a Product on Steam.",
+      "worth": "N/A",
+      "published_date": "2026-12-21 22:13:01",
+      "end_date": "N/A",
+      "status": "Active",
+      "delivery": "external_steam_key",
+      "content_kind": "game_or_other",
+      "gamerpower_url": "https://www.gamerpower.com/let-my-family-in-playtest-steam-key-giveaway",
+      "key_region_status": "unknown_no_explicit_ru_block_seen",
+      "pre_filter": {
+        "rejected": true,
+        "reason": "hard_reject:playtest"
+      }
+    },
     {
       "source": "GamerPower",
       "source_id": 3903,
