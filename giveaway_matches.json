@@ -1,17 +1,17 @@
 {
   "schema_version": "0.7.0",
-  "updated_at_utc": "2026-12-24T11:37:29+00:00",
+  "updated_at_utc": "2026-12-24T18:51:29+00:00",
   "run_degraded": false,
   "source_errors": [],
   "input_status": {
     "library": {
       "stale": false,
-      "age_seconds": 3952,
+      "age_seconds": 29992,
       "reason": null
     },
     "owned_dlc": {
       "stale": false,
-      "age_seconds": 3952,
+      "age_seconds": 29992,
       "reason": null
     },
     "taste_profile_loaded": true
@@ -366,8 +366,8 @@
         "reason": null
       },
       "steam_match": {
-        "appid": 4310440,
-        "name": "Crown Siege",
+        "appid": 2447980,
+        "name": "Crown Gambit",
         "search_match_score": 0.5,
         "query_used": "Crown",
         "lookup_mode": "base_game_fallback",
@@ -375,8 +375,8 @@
         "matched_product_role": "base_game_only"
       },
       "base_game": {
-        "appid": 4310440,
-        "name": "Crown Siege",
+        "appid": 2447980,
+        "name": "Crown Gambit",
         "owned": false
       },
       "steam_ru": {
@@ -384,48 +384,50 @@
         "verification": "needs_review",
         "reason": "base_game_found_but_dlc_appid_unresolved",
         "base_game_store_metadata": {
-          "appid": 4310440,
+          "appid": 2447980,
           "checked": true,
           "reachable": true,
           "verification": "not_free_in_ru",
-          "reason": "ru_final_price:23900",
+          "reason": "ru_final_price:35700",
           "steam_type": "game",
-          "steam_name": "Crown Siege",
+          "steam_name": "Crown Gambit",
           "is_free": false,
           "price_overview": {
             "currency": "RUB",
-            "initial": 29900,
-            "final": 23900,
-            "discount_percent": 20,
-            "initial_formatted": "299 руб.",
-            "final_formatted": "239 руб."
+            "initial": 65000,
+            "final": 35700,
+            "discount_percent": 45,
+            "initial_formatted": "650 руб.",
+            "final_formatted": "357 руб."
           },
           "developers": [
-            "JOrbits Games"
+            "WILD WITS GAMES"
           ],
           "publishers": [
-            "2 Left Thumbs"
+            "Serenity Forge"
           ],
           "genres": [
-            "Action",
-            "Casual",
-            "Simulation",
+            "Adventure",
+            "Indie",
+            "RPG",
             "Strategy"
           ],
           "categories": [
             "Single-player",
             "Steam Achievements",
-            "Custom Volume Controls",
-            "Mouse Only Option",
-            "Playable without Timed Input",
-            "Touch Only Option",
-            "Partial Controller Support",
+            "Full controller support",
+            "DualShock Controller Support",
+            "DualShock Controller Support",
+            "DualSense Controller Support",
+            "DualSense Controller Support",
             "Steam Cloud",
-            "Stats",
             "Family Sharing"
           ],
-          "short_description": "A short incremental siege game centered around growing and strengthening an army to defend your kingdom. Seize the crown from an endless wave of enemies for your best chance at survival!",
-          "dlc": [],
+          "short_description": "Play as three intrepid paladins through a terrible war of succession to save a sinister medieval kingdom from political turmoil. Pick a side amongst noble families to choose the future monarch and crush those who stand in your way through board-shattering tactical card combat!",
+          "dlc": [
+            3795510,
+            3795890
+          ],
           "fullgame": null
         }
       },
@@ -433,7 +435,7 @@
         "eligible": null,
         "reason": "base_game_name_mismatch",
         "expected_base_name": "Crown",
-        "resolved_base_name": "Crown Siege"
+        "resolved_base_name": "Crown Gambit"
       },
       "taste": {
         "score": 0,
