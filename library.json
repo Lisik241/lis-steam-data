@@ -1,16 +1,16 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-24T10:31:37+00:00",
+  "updated_at_utc": "2026-12-25T10:41:56+00:00",
   "game_count": 90,
-  "total_playtime_hours": 1327.8,
+  "total_playtime_hours": 1328.3,
   "games": [
     {
       "appid": 5189500,
       "name": "A Place for Every Potion",
-      "playtime_forever_minutes": 206,
-      "playtime_forever_hours": 3.4,
-      "playtime_2weeks_minutes": 206,
-      "playtime_2weeks_hours": 3.4
+      "playtime_forever_minutes": 230,
+      "playtime_forever_hours": 3.8,
+      "playtime_2weeks_minutes": 230,
+      "playtime_2weeks_hours": 3.8
     },
     {
       "appid": 1336490,
@@ -391,9 +391,9 @@
     {
       "appid": 1623730,
       "name": "Palworld",
-      "playtime_forever_minutes": 3981,
-      "playtime_forever_hours": 66.3,
-      "playtime_2weeks_minutes": 1816,
+      "playtime_forever_minutes": 3984,
+      "playtime_forever_hours": 66.4,
+      "playtime_2weeks_minutes": 1818,
       "playtime_2weeks_hours": 30.3
     },
     {
@@ -415,10 +415,10 @@
     {
       "appid": 5066090,
       "name": "Piece and Quiet: A Stained Glass Restoration",
-      "playtime_forever_minutes": 135,
-      "playtime_forever_hours": 2.2,
-      "playtime_2weeks_minutes": 135,
-      "playtime_2weeks_hours": 2.2
+      "playtime_forever_minutes": 140,
+      "playtime_forever_hours": 2.3,
+      "playtime_2weeks_minutes": 140,
+      "playtime_2weeks_hours": 2.3
     },
     {
       "appid": 405640,
