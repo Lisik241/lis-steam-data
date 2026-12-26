@@ -1,23 +1,23 @@
 {
   "schema_version": "0.7.0",
-  "updated_at_utc": "2026-12-25T21:21:08+00:00",
+  "updated_at_utc": "2026-12-26T06:04:49+00:00",
   "run_degraded": false,
   "source_errors": [],
   "input_status": {
     "library": {
       "stale": false,
-      "age_seconds": 38352,
+      "age_seconds": 69773,
       "reason": null
     },
     "owned_dlc": {
       "stale": false,
-      "age_seconds": 38352,
+      "age_seconds": 69773,
       "reason": null
     },
     "taste_profile_loaded": true
   },
   "region": "RU",
-  "match_count": 16,
+  "match_count": 17,
   "bands": {
     "must_claim": 0,
     "likely_match": 0,
@@ -25,7 +25,7 @@
     "family_only": 0,
     "needs_review": 7,
     "low_priority": 1,
-    "skip": 8
+    "skip": 9
   },
   "items": [
     {
@@ -1547,6 +1547,109 @@
         "matched_concepts": [],
         "band": "skip",
         "explanation": "base game is not owned; DLC has no current use; gameplay DLC rather than promo/account reward; Steam/GamerPower metadata does not expose enough taste signals yet"
+      }
+    },
+    {
+      "source": "GamerPower",
+      "source_id": 3916,
+      "title": "Path of Exile 2: Conquerors of Wraeclast Mystery Box",
+      "source_title": "Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway",
+      "type": "DLC",
+      "platforms": "PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S",
+      "description": "Path of Exile 2 players can grab a free Conquerors of Wraeclast Mystery Box, normally 50 points. One per account, and only for accounts created before December 24, 2026. Open the in-game shop to trigger it and the box lands in your Microtransaction Stash.",
+      "instructions": "1. Open the giveaway page for the details.\r\n2. Launch Path of Exile 2 and open the in-game shop (the website shop does not count).\r\n3. The Mystery Box will be added to your Microtransaction Stash, it can take around 30 minutes to appear.\r\n4. Claim it before January 8, 2027!",
+      "worth": "N/A",
+      "published_date": "2026-12-25 19:57:38",
+      "end_date": "2027-01-08 23:59:00",
+      "status": "Active",
+      "delivery": "direct_or_unknown",
+      "content_kind": "unknown_dlc",
+      "gamerpower_url": "https://www.gamerpower.com/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
+      "key_region_status": null,
+      "pre_filter": {
+        "rejected": false,
+        "reason": null
+      },
+      "steam_match": {
+        "appid": 2694490,
+        "name": "Path of Exile 2",
+        "search_match_score": 1.0,
+        "query_used": "Path of Exile 2",
+        "lookup_mode": "base_game_fallback",
+        "base_game_query": "Path of Exile 2",
+        "matched_product_role": "base_game_only"
+      },
+      "base_game": {
+        "appid": 2694490,
+        "name": "Path of Exile 2",
+        "owned": false
+      },
+      "steam_ru": {
+        "checked": false,
+        "verification": "needs_review",
+        "reason": "base_game_found_but_dlc_appid_unresolved",
+        "base_game_store_metadata": {
+          "appid": 2694490,
+          "checked": true,
+          "reachable": true,
+          "verification": "reject_f2p",
+          "reason": "steam_marks_app_as_permanently_free",
+          "steam_type": "game",
+          "steam_name": "Path of Exile 2",
+          "is_free": true,
+          "price_overview": {},
+          "developers": [
+            "Grinding Gear Games"
+          ],
+          "publishers": [
+            "Grinding Gear Games"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Massively Multiplayer",
+            "RPG",
+            "Free To Play"
+          ],
+          "categories": [
+            "Single-player",
+            "Multi-player",
+            "MMO",
+            "Co-op",
+            "Online Co-op",
+            "Full controller support",
+            "DualShock Controller Support",
+            "DualShock Controller Support",
+            "DualSense Controller Support",
+            "DualSense Controller Support",
+            "HDR available"
+          ],
+          "short_description": "Path of Exile 2 is a next generation Action RPG from Grinding Gear Games, featuring co-op for up to six players. Set years after the original Path of Exile, you will return to the dark world of Wraeclast and seek to end the corruption that is spreading.",
+          "dlc": [
+            5443620,
+            5443610,
+            4619840,
+            4619870,
+            4619850,
+            4619880,
+            4619860,
+            4619890
+          ],
+          "fullgame": null
+        }
+      },
+      "dlc_gate": {
+        "eligible": false,
+        "reason": "base_game_not_owned",
+        "base_appid": 2694490
+      },
+      "taste": {
+        "score": 0,
+        "positive_signals": [],
+        "negative_signals": [],
+        "matched_concepts": [],
+        "band": "skip",
+        "explanation": "base game is not owned; DLC has no current use; Steam/GamerPower metadata does not expose enough taste signals yet"
       }
     },
     {
