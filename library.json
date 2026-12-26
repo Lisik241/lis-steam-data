@@ -1,16 +1,16 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-25T10:41:56+00:00",
+  "updated_at_utc": "2026-12-26T10:10:17+00:00",
   "game_count": 90,
-  "total_playtime_hours": 1328.3,
+  "total_playtime_hours": 1332.5,
   "games": [
     {
       "appid": 5189500,
       "name": "A Place for Every Potion",
       "playtime_forever_minutes": 230,
       "playtime_forever_hours": 3.8,
-      "playtime_2weeks_minutes": 230,
-      "playtime_2weeks_hours": 3.8
+      "playtime_2weeks_minutes": 210,
+      "playtime_2weeks_hours": 3.5
     },
     {
       "appid": 1336490,
@@ -223,10 +223,10 @@
     {
       "appid": 1030300,
       "name": "Hollow Knight: Silksong",
-      "playtime_forever_minutes": 7429,
-      "playtime_forever_hours": 123.8,
-      "playtime_2weeks_minutes": 189,
-      "playtime_2weeks_hours": 3.1
+      "playtime_forever_minutes": 7485,
+      "playtime_forever_hours": 124.8,
+      "playtime_2weeks_minutes": 246,
+      "playtime_2weeks_hours": 4.1
     },
     {
       "appid": 2420110,
@@ -391,10 +391,10 @@
     {
       "appid": 1623730,
       "name": "Palworld",
-      "playtime_forever_minutes": 3984,
-      "playtime_forever_hours": 66.4,
-      "playtime_2weeks_minutes": 1818,
-      "playtime_2weeks_hours": 30.3
+      "playtime_forever_minutes": 4182,
+      "playtime_forever_hours": 69.7,
+      "playtime_2weeks_minutes": 1923,
+      "playtime_2weeks_hours": 32.0
     },
     {
       "appid": 1184370,
@@ -417,8 +417,8 @@
       "name": "Piece and Quiet: A Stained Glass Restoration",
       "playtime_forever_minutes": 140,
       "playtime_forever_hours": 2.3,
-      "playtime_2weeks_minutes": 140,
-      "playtime_2weeks_hours": 2.3
+      "playtime_2weeks_minutes": 78,
+      "playtime_2weeks_hours": 1.3
     },
     {
       "appid": 405640,
