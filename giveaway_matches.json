@@ -1,17 +1,17 @@
 {
   "schema_version": "0.7.0",
-  "updated_at_utc": "2026-12-27T15:24:27+00:00",
+  "updated_at_utc": "2026-12-27T20:43:15+00:00",
   "run_degraded": false,
   "source_errors": [],
   "input_status": {
     "library": {
       "stale": false,
-      "age_seconds": 17960,
+      "age_seconds": 37088,
       "reason": null
     },
     "owned_dlc": {
       "stale": false,
-      "age_seconds": 17960,
+      "age_seconds": 37088,
       "reason": null
     },
     "taste_profile_loaded": true
@@ -39,7 +39,7 @@
       "instructions": "1. Open the Tagah Character Pack page on Steam.\r\n2. Sign in to your Steam account.\r\n3. Click \"Add to Library\" / \"Download\" to claim it free.\r\n4. Make sure to claim it before December 27, 2026!",
       "worth": "$6.99",
       "published_date": "2026-12-21 12:39:16",
-      "end_date": "2026-12-27 23:59:00",
+      "end_date": "2026-12-28 23:59:00",
       "status": "Active",
       "delivery": "direct_or_unknown",
       "content_kind": "gameplay_dlc",
