@@ -1,16 +1,16 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-28T11:41:40+00:00",
+  "updated_at_utc": "2026-12-29T11:11:17+00:00",
   "game_count": 90,
-  "total_playtime_hours": 1347.9,
+  "total_playtime_hours": 1358.9,
   "games": [
     {
       "appid": 5189500,
       "name": "A Place for Every Potion",
       "playtime_forever_minutes": 230,
       "playtime_forever_hours": 3.8,
-      "playtime_2weeks_minutes": 98,
-      "playtime_2weeks_hours": 1.6
+      "playtime_2weeks_minutes": 73,
+      "playtime_2weeks_hours": 1.2
     },
     {
       "appid": 1336490,
@@ -223,10 +223,10 @@
     {
       "appid": 1030300,
       "name": "Hollow Knight: Silksong",
-      "playtime_forever_minutes": 7540,
-      "playtime_forever_hours": 125.7,
-      "playtime_2weeks_minutes": 300,
-      "playtime_2weeks_hours": 5.0
+      "playtime_forever_minutes": 7568,
+      "playtime_forever_hours": 126.1,
+      "playtime_2weeks_minutes": 328,
+      "playtime_2weeks_hours": 5.5
     },
     {
       "appid": 2420110,
@@ -391,10 +391,10 @@
     {
       "appid": 1623730,
       "name": "Palworld",
-      "playtime_forever_minutes": 5049,
-      "playtime_forever_hours": 84.2,
-      "playtime_2weeks_minutes": 2583,
-      "playtime_2weeks_hours": 43.0
+      "playtime_forever_minutes": 5680,
+      "playtime_forever_hours": 94.7,
+      "playtime_2weeks_minutes": 3215,
+      "playtime_2weeks_hours": 53.6
     },
     {
       "appid": 1184370,

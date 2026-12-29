@@ -1,10 +1,10 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-28T11:41:40+00:00",
+  "updated_at_utc": "2026-12-29T11:11:17+00:00",
   "country_code": "RU",
   "language": "russian",
   "game_count_checked": 90,
-  "total_dlc_count": 246,
+  "total_dlc_count": 325,
   "games": [
     {
       "game_appid": 5189500,
@@ -3807,23 +3807,1831 @@
     {
       "game_appid": 218620,
       "game_name": "PAYDAY 2",
-      "store_details_available": false,
-      "dlc_count": 0,
-      "dlc": [],
-      "dlc_data_source": "unavailable"
+      "store_details_available": true,
+      "dlc_count": 78,
+      "dlc": [
+        {
+          "appid": 2353510,
+          "name": "App 2353510",
+          "type": null,
+          "is_free": null,
+          "short_description": null,
+          "header_image": null,
+          "release_date": null,
+          "price": null,
+          "store_details_available": false
+        },
+        {
+          "appid": 2353511,
+          "name": "App 2353511",
+          "type": null,
+          "is_free": null,
+          "short_description": null,
+          "header_image": null,
+          "release_date": null,
+          "price": null,
+          "store_details_available": false
+        },
+        {
+          "appid": 2353512,
+          "name": "App 2353512",
+          "type": null,
+          "is_free": null,
+          "short_description": null,
+          "header_image": null,
+          "release_date": null,
+          "price": null,
+          "store_details_available": false
+        },
+        {
+          "appid": 3188980,
+          "name": "App 3188980",
+          "type": null,
+          "is_free": null,
+          "short_description": null,
+          "header_image": null,
+          "release_date": null,
+          "price": null,
+          "store_details_available": false
+        },
+        {
+          "appid": 4543600,
+          "name": "App 4543600",
+          "type": null,
+          "is_free": null,
+          "short_description": null,
+          "header_image": null,
+          "release_date": null,
+          "price": null,
+          "store_details_available": false
+        },
+        {
+          "appid": 5149580,
+          "name": "App 5149580",
+          "type": null,
+          "is_free": null,
+          "short_description": null,
+          "header_image": null,
+          "release_date": null,
+          "price": null,
+          "store_details_available": false
+        },
+        {
+          "appid": 826090,
+          "name": "PAYDAY 2 VR",
+          "type": "dlc",
+          "is_free": true,
+          "short_description": "Step into the world of a heister! PAYDAY 2 VR is the full PAYDAY 2 experience, where you really get a sense of every cop, dozer, cloaker and medic closing in on you.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826090/header.jpg?t=1794918941",
+          "release_date": {
+            "coming_soon": false,
+            "date": "15 мар. 2018 г."
+          },
+          "price": null,
+          "store_details_available": true
+        },
+        {
+          "appid": 264610,
+          "name": "PAYDAY 2: Armored Transport",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Armored Transport DLC is the second DLC pack for PAYDAY 2 and lets players do every heisters dream – robbing armored transports, full of valuables, right in the middle of Washington D.C. If they're lucky, they can hit it big with a classic train robbery.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264610/header.jpg?t=1794909585",
+          "release_date": {
+            "coming_soon": false,
+            "date": "14 ноя. 2013 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 17900,
+            "final_price": 179.0,
+            "discount_percent": 25,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "179 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 450660,
+          "name": "PAYDAY 2: Biker Character Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Loyalty can always be bought...The Biker Character Pack is the 10th character pack for PAYDAY 2. We are especially proud to introduce Ron Perlman as our new PAYDAY member Rust! The Biker Character Pack comes with the Breaker 12G Shotgun, the Chain Whip melee weapon, the Biker Perk Deck and Rust’s Mask.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/450660/header.jpg?t=1794909714",
+          "release_date": {
+            "coming_soon": false,
+            "date": "16 июн. 2016 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 9900,
+            "initial_price": 99.0,
+            "final_price_minor_units": 7900,
+            "final_price": 79.0,
+            "discount_percent": 20,
+            "formatted_initial": "99 руб.",
+            "formatted_final": "79 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1778790,
+          "name": "PAYDAY 2: Black Cat Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Банда Payday отправляется в плавание, чтобы нанести удар по самому больному месту триады &quot;Золотой кинжал&quot; – их плавучей крепости-казино.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778790/header.jpg?t=1794909716",
+          "release_date": {
+            "coming_soon": false,
+            "date": "13 окт. 2021 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16900,
+            "final_price": 169.0,
+            "discount_percent": 29,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "169 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1184411,
+          "name": "PAYDAY 2: Border Crossing Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Банда Payday отправляется в Мексику! Это дополнение содержит два ограбления. Главное ограбление можно пройти как скрытно, так и громко. Также оно включает в себе опцию препланирования. Второстепенное ограбление-&quot;готовка&quot; можно пройти только громким подходом и оно происходит в том же месте, но с другим сценарием.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184411/header.jpg?t=1794909729",
+          "release_date": {
+            "coming_soon": false,
+            "date": "7 ноя. 2019 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16900,
+            "final_price": 169.0,
+            "discount_percent": 29,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "169 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1347750,
+          "name": "PAYDAY 2: Breakfast in Tijuana Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Банда Payday готовит атаку на полицейский участок в Тихуане на рассвете, чтобы спасти своего друга.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1347750/header.jpg?t=1794909896",
+          "release_date": {
+            "coming_soon": false,
+            "date": "30 июн. 2020 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16900,
+            "final_price": 169.0,
+            "discount_percent": 29,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "169 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1449450,
+          "name": "PAYDAY 2: Buluc's Mansion Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Влад связывается с бандой Payday, чтобы они проникнили в хорошо-охраняемый особняк криминального авторитета Булука и устранили его.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449450/header.jpg?t=1794909897",
+          "release_date": {
+            "coming_soon": false,
+            "date": "11 ноя. 2020 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16900,
+            "final_price": 169.0,
+            "discount_percent": 29,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "169 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1184412,
+          "name": "PAYDAY 2: Cartel Optics Mod Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Мексиканские преступные картели имеют хорошие связи и доступ к самым наилучшим оружейным технологиям, которые можно купить за деньги. Когда банда Payday прибудет в Мексику, у них будет возможность заполучить набор улучшенных прицелов и других модификаций.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184412/header.jpg?t=1794909900",
+          "release_date": {
+            "coming_soon": false,
+            "date": "7 ноя. 2019 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 337661,
+          "name": "PAYDAY 2: Clover Character Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Luck of the Irish.The Clover Character Pack is the 14th DLC for PAYDAY 2. It allows heisters to play as Clover, the Irish Burglar of the PAYDAY gang. Other than Clover herself, it includes the Burglar perk deck, Clover's mask, Clover's Shillelagh melee weapon and the Queen's Wrath assault rifle.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337661/header.jpg?t=1794910110",
+          "release_date": {
+            "coming_soon": false,
+            "date": "16 дек. 2014 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 9900,
+            "initial_price": 99.0,
+            "final_price_minor_units": 7900,
+            "final_price": 79.0,
+            "discount_percent": 20,
+            "formatted_initial": "99 руб.",
+            "formatted_final": "79 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 344140,
+          "name": "PAYDAY 2: Dragan Character Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Cruel, brutal and utterly ruthless.The Dragan Character Pack is the 16th DLC for PAYDAY 2. It allows heisters to play as Dragan, the Croatian Infiltrator of the PAYDAY gang. Other than Dragan himself, it includes the Infiltrator perk deck, Dragan's mask, Dragan's Cleaver knife melee weapon and the Lion's Roar assault rifle.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/344140/header.jpg?t=1794910269",
+          "release_date": {
+            "coming_soon": false,
+            "date": "22 янв. 2015 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 9900,
+            "initial_price": 99.0,
+            "final_price_minor_units": 7400,
+            "final_price": 74.0,
+            "discount_percent": 25,
+            "formatted_initial": "99 руб.",
+            "formatted_final": "74 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1555040,
+          "name": "PAYDAY 2: Dragon Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Банда Payday вернулась с новым контрактом и косметическими предметами, чтобы украсть бесценную золотую статую дракона в Китай-городе, Сан-Франциско.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1555040/header.jpg?t=1794910272",
+          "release_date": {
+            "coming_soon": false,
+            "date": "17 мар. 2021 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16900,
+            "final_price": 169.0,
+            "discount_percent": 29,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "169 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1255151,
+          "name": "PAYDAY 2: Federales Weapon Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Federales Weapon Pack DLC includes three new pistols, all of which are capable of full auto fire. Each of these weapons also has an akimbo option. 10 new weapon mods are also included.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1255151/header.jpg?t=1794910566",
+          "release_date": {
+            "coming_soon": false,
+            "date": "27 фев. 2020 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1351060,
+          "name": "PAYDAY 2: Fugitive Weapon Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "OVERKILL представляет the Fugitive Weapon Pack, который предлагает несколько пушек для любой группы весельчаков, которые в бегах от полиции. Включает в себя 3 оружия(плюс парное оружие) и 12 модификаций.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1351060/header.jpg?t=1794910568",
+          "release_date": {
+            "coming_soon": false,
+            "date": "30 июн. 2020 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 320030,
+          "name": "PAYDAY 2: Gage Assault Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "When plan A is not an option.The Gage Assault Pack DLC is the tenth DLC pack for PAYDAY 2 and adds an arsenal of assault weapons to the PAYDAY gang to control the chaos of the battlefield. Three new assault rifles, four new melee weapons, the return of the GL40 grenade launcher, a host of mods, four new masks, patterns and materials are...",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/320030/header.jpg?t=1794910570",
+          "release_date": {
+            "coming_soon": false,
+            "date": "4 сен. 2014 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 13500,
+            "final_price": 135.0,
+            "discount_percent": 20,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "135 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 401650,
+          "name": "PAYDAY 2: Gage Chivalry Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Time to explore the art of ancient warfare and get medieval on some asses.The Gage Chivalry Pack is the 28th DLC for PAYDAY 2 and is a collaboration between Torn Banner Studios and OVERKILL! Go medieval on D.C.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/401650/header.jpg?t=1794910572",
+          "release_date": {
+            "coming_soon": false,
+            "date": "10 сен. 2015 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 331900,
+          "name": "PAYDAY 2: Gage Historical Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Meet the real classics.The Gage Historical Pack DLC is the 12th DLC pack for PAYDAY 2 and adds a variety of historical weapons so you can heist as if it was World War II.Four new ranged weapons, four new melee weapons, twice the weapon slots, a host of mods, four new masks, patterns and materials are also included.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/331900/header.jpg?t=1794910575",
+          "release_date": {
+            "coming_soon": false,
+            "date": "13 ноя. 2014 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 13500,
+            "final_price": 135.0,
+            "discount_percent": 20,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "135 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 259381,
+          "name": "PAYDAY 2: Gage Mod Courier",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Gage Mod Courier DLC is the sixth DLC for PAYDAY 2. It allows players to act as a courier for Gage the arms dealer, picking up packages containing mods that are scattered all over D.C. The DLC introduces no less than 28 new weapon modifications for the player to tinker with.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/259381/header.jpg?t=1794910577",
+          "release_date": {
+            "coming_soon": false,
+            "date": "10 апр. 2014 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 13500,
+            "final_price": 135.0,
+            "discount_percent": 20,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "135 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 384021,
+          "name": "PAYDAY 2: Gage Ninja Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Friends, it's time you learn a little something - from the Ninja.The Gage Ninja Pack DLC is the 26th DLC pack for PAYDAY 2 and adds an array of Ninja weapons that Gage brought with him from his travels to the east.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/384021/header.jpg?t=1794910763",
+          "release_date": {
+            "coming_soon": false,
+            "date": "16 июл. 2015 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 612900,
+          "name": "PAYDAY 2: Gage Russian Weapon Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "A delivery from RussiaGage just a got a delivery from a foreign contact - a container full of russian weapons. These guns won’t break due to a speck of dust or some drops of water. They‘ll withstand a nuclear blast and will never jam. They are built to get the job done.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612900/header.jpg?t=1794910766",
+          "release_date": {
+            "coming_soon": false,
+            "date": "23 мар. 2017 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 311050,
+          "name": "PAYDAY 2: Gage Shotgun Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Finally shotguns get some love!The Gage Shotgun Pack DLC is the ninth DLC pack for PAYDAY 2 and adds Gage's favorite shotguns to the player's weapon arsenal. Depending on what kind of ammo type you use, the shotgun pellets you fire can have armor penetration or be explosive, stunning your opponents.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311050/header.jpg?t=1794910769",
+          "release_date": {
+            "coming_soon": false,
+            "date": "3 июл. 2014 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 13500,
+            "final_price": 135.0,
+            "discount_percent": 20,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "135 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 259380,
+          "name": "PAYDAY 2: Gage Sniper Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Gage Sniper Pack DLC is the seventh DLC pack for PAYDAY 2 and adds powerful sniper rifles to the player's weapon arsenal. The bullets from a sniper rifle have armor penetration which means they can go through objects like walls. One bullet can even pierce several enemies.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/259380/header.jpg?t=1794910772",
+          "release_date": {
+            "coming_soon": false,
+            "date": "8 мая. 2014 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 13500,
+            "final_price": 135.0,
+            "discount_percent": 20,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "135 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 548420,
+          "name": "PAYDAY 2: Gage Spec Ops Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "A brand new special weapon and 12 new weapon modifications that will add a deadlier dimension to any arsenal. The mods will also drop in the Card Loot Drop after successfully completing a heist. Gage guarantees that these mods can suit any firearms flavor and enhance the combat efficiency highly.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548420/header.jpg?t=1794910774",
+          "release_date": {
+            "coming_soon": false,
+            "date": "24 ноя. 2016 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 267380,
+          "name": "PAYDAY 2: Gage Weapon Pack #01",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Gage Weapon Pack #01 is the third DLC pack for PAYDAY 2. Frag Grenades make their first entry into the PAYDAY series and are bound to spice things up. With the new Grenade Case asset, players can share grenades with each other in the heists.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/267380/header.jpg?t=1794910777",
+          "release_date": {
+            "coming_soon": false,
+            "date": "5 дек. 2013 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 13500,
+            "final_price": 135.0,
+            "discount_percent": 20,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "135 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 275590,
+          "name": "PAYDAY 2: Gage Weapon Pack #02",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Gage Weapon Pack #02 is the fifth DLC pack for PAYDAY 2. The Cloaker makes a return to put fear in the hearts of every criminal. Gage has the perfect antidote however and brings back the Light Machine Gun and introduces melee combat weapons to counter them.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275590/header.jpg?t=1794910780",
+          "release_date": {
+            "coming_soon": false,
+            "date": "30 янв. 2014 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 13500,
+            "final_price": 135.0,
+            "discount_percent": 20,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "135 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1907080,
+          "name": "PAYDAY 2: Golden Dagger Tailor Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Payday Gang sets out to put an end to the triads chapter. With the help of new allies, donned in fresh gear we set our sights on.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1907080/header.jpg?t=1794910783",
+          "release_date": {
+            "coming_soon": false,
+            "date": "9 мар. 2022 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1654481,
+          "name": "PAYDAY 2: Guardians Tailor Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Guardians Tailor Pack включает в себя современную уличную одежду и четыре маски, основанные на китайской мифологии. Отличный прикид!",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1654481/header.jpg?t=1794911038",
+          "release_date": {
+            "coming_soon": false,
+            "date": "16 июн. 2021 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1449441,
+          "name": "PAYDAY 2: Gunslinger Weapon Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Доступно новое оружие. В этот раз - это три классических оружия из дикого запада: винтовка, дробовик и револьвер, а также 9 модификаций.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449441/header.jpg?t=1794911039",
+          "release_date": {
+            "coming_soon": false,
+            "date": "11 ноя. 2020 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 758420,
+          "name": "PAYDAY 2: h3h3 Character Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Ethan and Hila Klein never really thought they could benefit the PAYDAY gang. But Bain thought otherwise. As Ethan and Hila’s fame reached the sky, Bain saw an opportunity for some more “showmanship” and maybe improving public relations.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758420/header.jpg?t=1794918951",
+          "release_date": {
+            "coming_soon": false,
+            "date": "22 ноя. 2017 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16700,
+            "final_price": 167.0,
+            "discount_percent": 30,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "167 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 2074220,
+          "name": "PAYDAY 2: High Octane Tailor Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The High Octane Tailor Pack contains everything you need to step into the shoes of a biker, literally! Check it out here.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074220/header.jpg?t=1794911041",
+          "release_date": {
+            "coming_soon": false,
+            "date": "13 июл. 2022 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 2215010,
+          "name": "PAYDAY 2: Hostile Takeover Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Hostile Takeover Heist is available on its own or as part of the Hostile Takeover Bundle.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215010/header.jpg?t=1794911044",
+          "release_date": {
+            "coming_soon": false,
+            "date": "22 фев. 2023 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16900,
+            "final_price": 169.0,
+            "discount_percent": 29,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "169 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 323500,
+          "name": "PAYDAY 2: Hotline Miami",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Do you like hurting other people?The Hotline Miami DLC is the eleventh DLC pack for PAYDAY 2 and is a collaboration between Dennaton Games and OVERKILL.Enjoy an all-new heist, five new melee weapons, three new submachine guns, a ton of mods and eight new masks, patterns and materials - all of it inspired from Hotline Miami.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323500/header.jpg?t=1794911047",
+          "release_date": {
+            "coming_soon": false,
+            "date": "30 сен. 2014 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 17900,
+            "final_price": 179.0,
+            "discount_percent": 25,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "179 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1555050,
+          "name": "PAYDAY 2: Jiu Feng Smuggler Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "У банды Payday появился новый контакт для покупки оружия в Сан-Франциско. The Jiu Feng Smuggler Pack включает в себя дробовик, пистолет-пулемёт и пистолет (вместе с парными версиями для последних двух), а также 9 модификаций и 20 цветов для оружия.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1555050/header.jpg?t=1794911674",
+          "release_date": {
+            "coming_soon": false,
+            "date": "24 фев. 2021 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1619070,
+          "name": "PAYDAY 2: Jiu Feng Smuggler Pack 2",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Jiu Feng Smuggler Pack 2 включает в себя снайперскую винтовку, штурмовую винтовку с подствольным гранатометом, пистолет-пулемет (вместе с парной версией), 10 модификаций и 10 цветов для оружия.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619070/header.jpg?t=1794911675",
+          "release_date": {
+            "coming_soon": false,
+            "date": "19 мая. 2021 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1746580,
+          "name": "PAYDAY 2: Jiu Feng Smuggler Pack 3",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Прихвостни из &quot;Золотого Кинжала&quot; последнее время роятся вокруг банды, как разозлённые пчёлы – самое время немного улучшить арсенал. Гау Фонг никогда с этим не подводит, и предлагает на сей раз штурмовую винтовку, револьвер, пистолет с парным вариантом, а также модификации, раскраски и брелоки.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746580/header.jpg?t=1794911677",
+          "release_date": {
+            "coming_soon": false,
+            "date": "22 сен. 2021 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1901420,
+          "name": "PAYDAY 2: Jiu Feng Smuggler Pack 4",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Набор Jiu Feng Smuggler Pack 4 содержит новое оружие, модификации, раскраски и, впервые, эксклюзивные наборы.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1901420/header.jpg?t=1794911678",
+          "release_date": {
+            "coming_soon": false,
+            "date": "16 фев. 2022 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 2352300,
+          "name": "PAYDAY 2: Lawless Tailor Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Lawless Tailor Pack is available on its own or as part of the Crude Awakening Bundle.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352300/header.jpg?t=1794911911",
+          "release_date": {
+            "coming_soon": false,
+            "date": "22 мар. 2023 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 2074240,
+          "name": "PAYDAY 2: Lost in Transit Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Lost in Transit Heist is available on its own or as part of the Lost in Transit Bundle.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074240/header.jpg?t=1794911914",
+          "release_date": {
+            "coming_soon": false,
+            "date": "25 окт. 2022 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16900,
+            "final_price": 169.0,
+            "discount_percent": 29,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "169 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 2218650,
+          "name": "PAYDAY 2: McShay Mod Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "McShay Mod Pack is available on its own or as part of the Hostile Takeover Bundle.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2218650/header.jpg?t=1794911916",
+          "release_date": {
+            "coming_soon": false,
+            "date": "15 дек. 2022 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1945682,
+          "name": "PAYDAY 2: McShay Weapon Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Gun runner Gemma McShay provides the Gang with a new selection of weapons.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945682/header.jpg?t=1794912058",
+          "release_date": {
+            "coming_soon": false,
+            "date": "11 мая. 2022 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 2074230,
+          "name": "PAYDAY 2: McShay Weapon Pack 2",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The McShay Weapon Pack 2 contains a revolver and a shotgun, both available in akimbo. And a brand new prototype weapon.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074230/header.jpg?t=1794912061",
+          "release_date": {
+            "coming_soon": false,
+            "date": "21 сен. 2022 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 2200970,
+          "name": "PAYDAY 2: McShay Weapon Pack 3",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "McShay Weapon Pack 3 is available on its own or as part of the Hostile Takeover Bundle.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200970/header.jpg?t=1794912063",
+          "release_date": {
+            "coming_soon": false,
+            "date": "1 фев. 2023 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1778791,
+          "name": "PAYDAY 2: Mega City Tailor Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Добавьте в месть триаде &quot;Золотой кинжал&quot; щепотку стиля с этими потрясными костюмами и масками, вдохновленными культурой Китая.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778791/header.jpg?t=1794912067",
+          "release_date": {
+            "coming_soon": false,
+            "date": "13 окт. 2021 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1945681,
+          "name": "PAYDAY 2: Midland Ranch Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Payday Gang head to Texas to complete a job for Gemma McShay.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945681/header.jpg?t=1794912071",
+          "release_date": {
+            "coming_soon": false,
+            "date": "21 июн. 2022 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16900,
+            "final_price": 169.0,
+            "discount_percent": 29,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "169 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1906240,
+          "name": "PAYDAY 2: Mountain Master Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Payday Gang sets out to put an end to the triads chapter. Taking the fight to the triads in their own penthouse apartment.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1906240/header.jpg?t=1794912268",
+          "release_date": {
+            "coming_soon": false,
+            "date": "9 мар. 2022 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16900,
+            "final_price": 169.0,
+            "discount_percent": 29,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "169 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1252200,
+          "name": "PAYDAY 2: San Martín Bank Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Payday Gang is down in Mexico, preparing to hit a small town bank that has ties to a powerful drug cartel.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252200/header.jpg?t=1794912491",
+          "release_date": {
+            "coming_soon": false,
+            "date": "27 фев. 2020 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16900,
+            "final_price": 169.0,
+            "discount_percent": 29,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "169 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 548421,
+          "name": "PAYDAY 2: Scarface Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "YOU WANNA PLAY ROUGH?The Scarface™ Heist Pack is the 37th DLC pack for PAYDAY 2. The Scarface™ Heist Pack comes with The Scarface™ Mansion Heist, 2 new weapons, 4 masks, materials and patterns and 6 Achievements.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548421/header.jpg?t=1794912500",
+          "release_date": {
+            "coming_soon": false,
+            "date": "15 дек. 2016 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16000,
+            "final_price": 160.0,
+            "discount_percent": 33,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "160 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 374301,
+          "name": "PAYDAY 2: Sokol Character Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Though young, Sokol has everything to become a legendary heister.The Sokol Character Pack is the 25th DLC for PAYDAY 2. It allows heisters to play as Sokol the Russian, the Grinder of the PAYDAY gang. Other than Sokol himself, it includes the Grinder perk deck, Sokol's mask, Sokol's hockey stick melee weapon and the Valkyrie rifle.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374301/header.jpg?t=1794912573",
+          "release_date": {
+            "coming_soon": false,
+            "date": "25 июн. 2015 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 9900,
+            "initial_price": 99.0,
+            "final_price_minor_units": 7400,
+            "final_price": 74.0,
+            "discount_percent": 25,
+            "formatted_initial": "99 руб.",
+            "formatted_final": "74 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1945680,
+          "name": "PAYDAY 2: Southbound Tailor Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The crew heads southbound for Texas, donned in new outfits and ready for action.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945680/header.jpg?t=1794912679",
+          "release_date": {
+            "coming_soon": false,
+            "date": "20 апр. 2022 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 2200971,
+          "name": "PAYDAY 2: Street Smart Tailor Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Street Smart Tailor Pack is available on its own or as part of the Hostile Takeover Bundle.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200971/header.jpg?t=1794912686",
+          "release_date": {
+            "coming_soon": false,
+            "date": "16 ноя. 2022 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 468410,
+          "name": "PAYDAY 2: Sydney Character Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Anarchy isn’t just a watered down symbol on a t-shirt...The Sydney Character Pack is the 34th DLC for PAYDAY 2. Heisters can now play as the furious Sydney. It also contains the Anarchist Perk Deck together with the Bootleg Assault Rifle and Wing Melee Knife.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/468410/header.jpg?t=1794912690",
+          "release_date": {
+            "coming_soon": false,
+            "date": "12 мая. 2016 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 9900,
+            "initial_price": 99.0,
+            "final_price_minor_units": 7900,
+            "final_price": 79.0,
+            "discount_percent": 20,
+            "formatted_initial": "99 руб.",
+            "formatted_final": "79 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1184410,
+          "name": "PAYDAY 2: Tailor Pack 1",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Payday 2 получает свой первый Tailor Pack, чтобы отметить появление системы одежды в игре. Tailor Pack 1 добавляет четыре новых тематических костюмов, каждый из которых имеет 5 цветовых вариантов - что в общем составляет 20 новых костюмов!",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184410/header.jpg?t=1794913040",
+          "release_date": {
+            "coming_soon": false,
+            "date": "7 ноя. 2019 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1255150,
+          "name": "PAYDAY 2: Tailor Pack 2",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Tailor Pack 2 offers four new thematic outfits with five color variations for each one - for a total of 20 new looks.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1255150/header.jpg?t=1794913045",
+          "release_date": {
+            "coming_soon": false,
+            "date": "27 фев. 2020 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1449440,
+          "name": "PAYDAY 2: Tailor Pack 3",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The third Tailor Pack открывает новые возможности для кастомизации персонажа, включающие в себя 2 новых набора одежды с 4 вариантами расцветки и 12 новых перчаток.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449440/header.jpg?t=1794913049",
+          "release_date": {
+            "coming_soon": false,
+            "date": "11 ноя. 2020 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 366660,
+          "name": "PAYDAY 2: The Alesso Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Gang! Listen up!The Alesso Heist DLC is the 23rd DLC pack for PAYDAY 2 and is a collaboration with the DJ Alesso. Navigate through the Gensec arena, quiet or loud, and keep the show going while trying to crack Gensec's state of the art exhibition vaults containing loads of cash.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/366660/header.jpg?t=1794913054",
+          "release_date": {
+            "coming_soon": false,
+            "date": "21 мая. 2015 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16000,
+            "final_price": 160.0,
+            "discount_percent": 33,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "160 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 306690,
+          "name": "PAYDAY 2: The Big Bank Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "If money is the lifeblood of this city, then the Benevolent bank is its beating heart.The Big Bank DLC is the eighth DLC pack for PAYDAY 2 and adds the new contact the Dentist, the biggest heist yet called the Big Bank as well as the new Preplanning feature.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306690/header.jpg?t=1794913063",
+          "release_date": {
+            "coming_soon": false,
+            "date": "17 июн. 2014 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 17900,
+            "final_price": 179.0,
+            "discount_percent": 25,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "179 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 487210,
+          "name": "PAYDAY 2: The Biker Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "All aboard!The Biker Heist Pack is the 34th DLC pack for PAYDAY 2. The Biker Heist Pack comes with a two day Heist, weapons, masks, patterns, materials and 6 new achievements.A TWO DAY HEISTThe Elephant is after something, and Rust is the key to get it.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/487210/header.jpg?t=1794917550",
+          "release_date": {
+            "coming_soon": false,
+            "date": "16 июн. 2016 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16000,
+            "final_price": 160.0,
+            "discount_percent": 33,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "160 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 339480,
+          "name": "PAYDAY 2: The Bomb Heists",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Bombs Away!The Bomb Heists DLC is the 15th DLC pack for PAYDAY 2 and adds the first two heists from the new contact known as the Butcher. It's bombs away as you help the Butcher succeed with the heists Dockyard and Forest as a part of the Bomb job.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339480/header.jpg?t=1794917551",
+          "release_date": {
+            "coming_soon": false,
+            "date": "22 янв. 2015 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16000,
+            "final_price": 160.0,
+            "discount_percent": 33,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "160 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 351890,
+          "name": "PAYDAY 2: The Butcher's AK/CAR Mod Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "A large shipment is en route to the East Coast containing mods to the most popular classics – the American CAR and the Russian AK. The Butcher's AK/CAR Mod Pack is the 19th DLC pack for PAYDAY 2. The Butcher is looking to gain a market share by providing unique mods for two of the most popular weapon families - and with good reason.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/351890/header.jpg?t=1794917552",
+          "release_date": {
+            "coming_soon": false,
+            "date": "26 фев. 2015 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 358150,
+          "name": "PAYDAY 2: The Butcher's BBQ Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "It's Sizzling Hot!The BBQ Weapon Pack is our 20th DLC for PAYDAY 2. Amp up your play style with the Fire based weapons so you can spew out flames like only a dragon could.Tired of the long, dark nights of howling cold? Over the snow and ice and biting sleet?",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/358150/header.jpg?t=1794917553",
+          "release_date": {
+            "coming_soon": false,
+            "date": "26 мар. 2015 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 349830,
+          "name": "PAYDAY 2: The Butcher's Western Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Wanted - Dead or Alive!The weapons that tamed the west. The Western Weapon Pack is our 21st DLC for PAYDAY 2. Stare down the law with these older than old school weapons that still pack a punch. Automatic fire is for people who can't aim anyway, right?Make your bullets count with the Peacemaker .",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/349830/header.jpg?t=1794917555",
+          "release_date": {
+            "coming_soon": false,
+            "date": "30 апр. 2015 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 337660,
+          "name": "PAYDAY 2: The Diamond Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Time to Shine.The Diamond Heist DLC is the 13th DLC pack for PAYDAY 2 and adds the fourth heist from the new contact known as the Dentist. It's time to shine for the PAYDAY gang with the most exciting heist yet - the Diamond heist. You've heard the legend of the Diamond. A meteorite that was found by Genghis Khan.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337660/header.jpg?t=1794918250",
+          "release_date": {
+            "coming_soon": false,
+            "date": "16 дек. 2014 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 17900,
+            "final_price": 179.0,
+            "discount_percent": 25,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "179 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 433730,
+          "name": "PAYDAY 2: The Goat Simulator Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "This is Going to be a Weird One, Gang.The Goat Simulator DLC is the 30th pack for PAYDAY 2, and is a collaboration between Coffee Stain Studios and OVERKILL. Vlad has a new mission for the gang, but things quickly get more... complicated once they arrive at the scene.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433730/header.jpg?t=1794918481",
+          "release_date": {
+            "coming_soon": false,
+            "date": "14 янв. 2016 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16000,
+            "final_price": 160.0,
+            "discount_percent": 33,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "160 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 374300,
+          "name": "PAYDAY 2: The Golden Grin Casino Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Las Vegas is a Desert Mirage, a Jewel Amongst the Sands.The Golden Grin Casino Heist DLC is the 24th DLC pack for PAYDAY 2 and is the final contract from the Dentist. She boasts more Five Diamond hotels than any other city in the world. Her shine and sparkle attracts tens of millions of dreamers every year.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374300/header.jpg?t=1794918483",
+          "release_date": {
+            "coming_soon": false,
+            "date": "25 июн. 2015 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16000,
+            "final_price": 160.0,
+            "discount_percent": 33,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "160 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 348090,
+          "name": "PAYDAY 2: The OVERKILL Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Get ready to rock!The OVERKILL Pack is our 17th DLC for PAYDAY 2. It allows heisters to use the Minigun and the Rocket Launcher weapons, the OVERKILL mask as well as a new OVERKILL Escape Van skin. There will be 3 weapon modifications for the Minigun as well as a total 10 extra achievements added.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/348090/header.jpg?t=1794918503",
+          "release_date": {
+            "coming_soon": false,
+            "date": "6 мар. 2015 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1654480,
+          "name": "PAYDAY 2: The Ukrainian Prisoner Heist",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "В этом дополнении банда Payday отправляется в доки Сан-Франциско, чтобы спасти друга, попавшего в беду.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1654480/header.jpg?t=1794918711",
+          "release_date": {
+            "coming_soon": false,
+            "date": "16 июн. 2021 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 16900,
+            "final_price": 169.0,
+            "discount_percent": 29,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "169 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 2076560,
+          "name": "PAYDAY 2: Tijuana Music Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "A collection of music from PAYDAY 2 selected from the Silk Road campaign.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076560/header.jpg?t=1794918928",
+          "release_date": {
+            "coming_soon": false,
+            "date": "31 авг. 2022 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 12600,
+            "final_price": 126.0,
+            "discount_percent": 25,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "126 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1255152,
+          "name": "PAYDAY 2: Weapon Color Pack 1",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Weapon Color Pack 1 for PAYDAY 2 expands on the number of colors available with the weapon color customization system.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1255152/header.jpg?t=1794918942",
+          "release_date": {
+            "coming_soon": false,
+            "date": "27 фев. 2020 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1347751,
+          "name": "PAYDAY 2: Weapon Color Pack 2",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The second Weapon Color Pack для PAYDAY 2 открывает 20 цветов для оружия, которые можно установить на оружие с помощью новой системы кастомизации цвета.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1347751/header.jpg?t=1794918944",
+          "release_date": {
+            "coming_soon": false,
+            "date": "30 июн. 2020 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1449442,
+          "name": "PAYDAY 2: Weapon Color Pack 3",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The third Weapon Color Pack для PAYDAY 2 открывает доступ к 20 новым цветам, которыми вы можете украсить своё оружие в специальном меню во время его модификации.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449442/header.jpg?t=1794918947",
+          "release_date": {
+            "coming_soon": false,
+            "date": "11 ноя. 2020 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 1824880,
+          "name": "PAYDAY 2: Winter Ghosts Tailor Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Банда Payday готовится к зиме с одеждой, стойкой к сезонным морозам и, хотелось бы надеяться, к пулям тоже.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824880/header.jpg?t=1794918948",
+          "release_date": {
+            "coming_soon": false,
+            "date": "15 дек. 2021 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 16900,
+            "initial_price": 169.0,
+            "final_price_minor_units": 11300,
+            "final_price": 113.0,
+            "discount_percent": 33,
+            "formatted_initial": "169 руб.",
+            "formatted_final": "113 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 441600,
+          "name": "PAYDAY 2: Wolf Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "The Return of Two Classics.The Wolf Pack DLC is the 31st DLC pack for PAYDAY 2 and symbolizes the return of two classic heists - the Counterfeit and Undercover jobs. It's finally time for Wolf to shine as the crew to goes to the Sunshine state in one job and pays the Taxman a visit in the other. This is the return of Bodhi's Pool Repair!",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/441600/header.jpg?t=1794918927",
+          "release_date": {
+            "coming_soon": false,
+            "date": "11 фев. 2016 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 23900,
+            "initial_price": 239.0,
+            "final_price_minor_units": 11900,
+            "final_price": 119.0,
+            "discount_percent": 50,
+            "formatted_initial": "239 руб.",
+            "formatted_final": "119 руб."
+          },
+          "store_details_available": true
+        },
+        {
+          "appid": 384020,
+          "name": "PAYDAY 2: Yakuza Character Pack",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Japan is a land of warriors...The Yakuza Character Pack is the 27th DLC for PAYDAY 2. It allows heisters to play as Japanese heister Jiro, the Yakuza of the PAYDAY gang. Other than Jiro himself, it includes the Yakuza perk deck, Jiro's mask, the Shinsakuto-Katana melee weapon and the Micro Uzi.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/384020/header.jpg?t=1794918950",
+          "release_date": {
+            "coming_soon": false,
+            "date": "27 авг. 2015 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 9900,
+            "initial_price": 99.0,
+            "final_price_minor_units": 7400,
+            "final_price": 74.0,
+            "discount_percent": 25,
+            "formatted_initial": "99 руб.",
+            "formatted_final": "74 руб."
+          },
+          "store_details_available": true
+        }
+      ]
     },
     {
       "game_appid": 5066090,
       "game_name": "Piece and Quiet: A Stained Glass Restoration",
-      "store_details_available": false,
-      "dlc_count": 0,
-      "dlc": [],
-      "dlc_data_source": "unavailable"
+      "store_details_available": true,
+      "dlc_count": 1,
+      "dlc": [
+        {
+          "appid": 5818610,
+          "name": "Piece and Quiet: A New Year's Tale",
+          "type": "dlc",
+          "is_free": false,
+          "short_description": "Шесть новых витражей рассказывают зимнюю сказку. Лесоруб с дочерью идут в лес за новогодней ёлкой для деревни, но в самой красивой ели живёт семья клестов. Соберите историю осколок за осколком в часовне, украшенной к празднику.",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5818610/ce91e62daeac207fcaf1d0cd713570ca368768ba/header.jpg?t=1798128005",
+          "release_date": {
+            "coming_soon": false,
+            "date": "24 дек. 2026 г."
+          },
+          "price": {
+            "country_code": "RU",
+            "currency": "RUB",
+            "initial_price_minor_units": 24500,
+            "initial_price": 245.0,
+            "final_price_minor_units": 20800,
+            "final_price": 208.0,
+            "discount_percent": 15,
+            "formatted_initial": "245 руб.",
+            "formatted_final": "208 руб."
+          },
+          "store_details_available": true
+        }
+      ]
     },
     {
       "game_appid": 405640,
       "game_name": "Pony Island",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 1,
       "dlc": [
         {
@@ -3842,21 +5650,20 @@
             "currency": "RUB",
             "initial_price_minor_units": 8200,
             "initial_price": 82.0,
-            "final_price_minor_units": 8200,
-            "final_price": 82.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "82 руб."
+            "final_price_minor_units": 2800,
+            "final_price": 28.0,
+            "discount_percent": 66,
+            "formatted_initial": "82 руб.",
+            "formatted_final": "28 руб."
           },
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 374040,
       "game_name": "Portal Knights",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 12,
       "dlc": [
         {
@@ -3875,11 +5682,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 7900,
             "initial_price": 79.0,
-            "final_price_minor_units": 7900,
-            "final_price": 79.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "79 руб."
+            "final_price_minor_units": 3900,
+            "final_price": 39.0,
+            "discount_percent": 51,
+            "formatted_initial": "79 руб.",
+            "formatted_final": "39 руб."
           },
           "store_details_available": true
         },
@@ -3913,11 +5720,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 8200,
             "initial_price": 82.0,
-            "final_price_minor_units": 8200,
-            "final_price": 82.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "82 руб."
+            "final_price_minor_units": 4100,
+            "final_price": 41.0,
+            "discount_percent": 50,
+            "formatted_initial": "82 руб.",
+            "formatted_final": "41 руб."
           },
           "store_details_available": true
         },
@@ -3937,11 +5744,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 8200,
             "initial_price": 82.0,
-            "final_price_minor_units": 8200,
-            "final_price": 82.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "82 руб."
+            "final_price_minor_units": 4100,
+            "final_price": 41.0,
+            "discount_percent": 50,
+            "formatted_initial": "82 руб.",
+            "formatted_final": "41 руб."
           },
           "store_details_available": true
         },
@@ -3961,11 +5768,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 25900,
             "initial_price": 259.0,
-            "final_price_minor_units": 25900,
-            "final_price": 259.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "259 руб."
+            "final_price_minor_units": 12900,
+            "final_price": 129.0,
+            "discount_percent": 50,
+            "formatted_initial": "259 руб.",
+            "formatted_final": "129 руб."
           },
           "store_details_available": true
         },
@@ -3985,11 +5792,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 25900,
             "initial_price": 259.0,
-            "final_price_minor_units": 25900,
-            "final_price": 259.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "259 руб."
+            "final_price_minor_units": 12900,
+            "final_price": 129.0,
+            "discount_percent": 50,
+            "formatted_initial": "259 руб.",
+            "formatted_final": "129 руб."
           },
           "store_details_available": true
         },
@@ -4009,11 +5816,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 7900,
             "initial_price": 79.0,
-            "final_price_minor_units": 7900,
-            "final_price": 79.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "79 руб."
+            "final_price_minor_units": 3900,
+            "final_price": 39.0,
+            "discount_percent": 51,
+            "formatted_initial": "79 руб.",
+            "formatted_final": "39 руб."
           },
           "store_details_available": true
         },
@@ -4047,11 +5854,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 9900,
             "initial_price": 99.0,
-            "final_price_minor_units": 9900,
-            "final_price": 99.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "99 руб."
+            "final_price_minor_units": 4900,
+            "final_price": 49.0,
+            "discount_percent": 51,
+            "formatted_initial": "99 руб.",
+            "formatted_final": "49 руб."
           },
           "store_details_available": true
         },
@@ -4071,11 +5878,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 7900,
             "initial_price": 79.0,
-            "final_price_minor_units": 7900,
-            "final_price": 79.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "79 руб."
+            "final_price_minor_units": 3900,
+            "final_price": 39.0,
+            "discount_percent": 51,
+            "formatted_initial": "79 руб.",
+            "formatted_final": "39 руб."
           },
           "store_details_available": true
         },
@@ -4095,11 +5902,11 @@
             "currency": "RUB",
             "initial_price_minor_units": 7900,
             "initial_price": 79.0,
-            "final_price_minor_units": 7900,
-            "final_price": 79.0,
-            "discount_percent": 0,
-            "formatted_initial": "",
-            "formatted_final": "79 руб."
+            "final_price_minor_units": 3900,
+            "final_price": 39.0,
+            "discount_percent": 51,
+            "formatted_initial": "79 руб.",
+            "formatted_final": "39 руб."
           },
           "store_details_available": true
         },
@@ -4117,8 +5924,7 @@
           "price": null,
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 108600,
@@ -4130,7 +5936,7 @@
     {
       "game_appid": 312520,
       "game_name": "Rain World",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 8,
       "dlc": [
         {
@@ -4325,8 +6131,7 @@
           },
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 1895880,
@@ -4339,7 +6144,7 @@
     {
       "game_appid": 2244130,
       "game_name": "Ratopia",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 1,
       "dlc": [
         {
@@ -4366,8 +6171,7 @@
           },
           "store_details_available": true
         }
-      ],
-      "dlc_data_source": "previous_catalog"
+      ]
     },
     {
       "game_appid": 617290,
