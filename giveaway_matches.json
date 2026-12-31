@@ -1,31 +1,31 @@
 {
   "schema_version": "0.7.0",
-  "updated_at_utc": "2026-12-30T22:11:10+00:00",
+  "updated_at_utc": "2026-12-31T06:38:24+00:00",
   "run_degraded": false,
   "source_errors": [],
   "input_status": {
     "library": {
       "stale": false,
-      "age_seconds": 40762,
+      "age_seconds": 71196,
       "reason": null
     },
     "owned_dlc": {
       "stale": false,
-      "age_seconds": 40762,
+      "age_seconds": 71196,
       "reason": null
     },
     "taste_profile_loaded": true
   },
   "region": "RU",
-  "match_count": 15,
+  "match_count": 13,
   "bands": {
     "must_claim": 0,
     "likely_match": 0,
     "conditional": 0,
     "family_only": 0,
     "needs_review": 5,
-    "low_priority": 1,
-    "skip": 9
+    "low_priority": 0,
+    "skip": 8
   },
   "items": [
     {
@@ -340,92 +340,6 @@
         "matched_concepts": [],
         "band": "needs_review",
         "explanation": "base game unresolved or mismatched; taste scoring deferred; permanent bonus/cosmetic DLC; surface only when base game is owned; Steam/GamerPower metadata does not expose enough taste signals yet"
-      }
-    },
-    {
-      "source": "GamerPower",
-      "source_id": 3716,
-      "title": "Dwarven Realms",
-      "source_title": "Dwarven Realms (Steam) Key Giveaway",
-      "type": "Game",
-      "platforms": "PC, Steam",
-      "description": "Claim free Steam keys for Dwarven Realms! Dwarven Realms is a 3D action-packed ARPG with epic powers and endless possibilities. Please note this Steam Key giveaway requires 10 ARP (Arena Reward Points) to claim a key. Fortunately, you can earn ARP daily for free.",
-      "instructions": "1. Log in to your free Alienware account and click the button to unlock your key (10 ARP required).\r\n2. Launch the Steam client and click the Games menu option.\r\n3. Choose \"activate a Product on Steam\" to redeem your Steam key.",
-      "worth": "$9.99",
-      "published_date": "2026-07-16 13:15:06",
-      "end_date": "N/A",
-      "status": "Active",
-      "delivery": "external_steam_key",
-      "content_kind": "game_or_other",
-      "gamerpower_url": "https://www.gamerpower.com/dwarven-realms-steam-key-giveaway",
-      "key_region_status": "unknown_no_explicit_ru_block_seen",
-      "pre_filter": {
-        "rejected": false,
-        "reason": null
-      },
-      "steam_match": {
-        "appid": 2015240,
-        "name": "Dwarven Realms",
-        "search_match_score": 1.0,
-        "query_used": "Dwarven Realms",
-        "lookup_mode": "candidate_title_variants",
-        "matched_product_role": "candidate_product"
-      },
-      "steam_ru": {
-        "appid": 2015240,
-        "checked": true,
-        "reachable": true,
-        "verification": "not_free_in_ru",
-        "reason": "ru_final_price:11500",
-        "steam_type": "game",
-        "steam_name": "Dwarven Realms",
-        "is_free": false,
-        "price_overview": {
-          "currency": "RUB",
-          "initial": 38500,
-          "final": 11500,
-          "discount_percent": 70,
-          "initial_formatted": "385 руб.",
-          "final_formatted": "115 руб."
-        },
-        "developers": [
-          "Crater Studios"
-        ],
-        "publishers": [
-          "Crater Studios"
-        ],
-        "genres": [],
-        "categories": [
-          "Single-player",
-          "Steam Achievements",
-          "Full controller support",
-          "Steam Leaderboards",
-          "Steam Turn Notifications",
-          "Family Sharing"
-        ],
-        "short_description": "Face massive hordes of mobs and unleash chaotic abilities that paint the screen with mayhem. Dive into the largest mob density of any 3D ARPG and slay them all. Wield epic powers, create your build, and shape a world of endless possibilities in the action-packed ARPG experience.",
-        "dlc": [],
-        "fullgame": null
-      },
-      "taste": {
-        "score": -4,
-        "positive_signals": [],
-        "negative_signals": [
-          "combat_loop_without_primary_hook"
-        ],
-        "matched_concepts": [
-          {
-            "concept": "combat_loop_without_primary_hook",
-            "weight": -4,
-            "evidence": [
-              "massive hordes",
-              "hordes of",
-              "slay them all"
-            ]
-          }
-        ],
-        "band": "low_priority",
-        "explanation": "external Steam key; store price does not invalidate the giveaway; negative fit: combat_loop_without_primary_hook"
       }
     },
     {
@@ -1723,125 +1637,6 @@
         "matched_concepts": [],
         "band": "skip",
         "explanation": "base game is not owned; DLC has no current use; permanent bonus/cosmetic DLC; surface only when base game is owned; external Steam key; store price does not invalidate the giveaway; Steam/GamerPower metadata does not expose enough taste signals yet"
-      }
-    },
-    {
-      "source": "GamerPower",
-      "source_id": 3482,
-      "title": "Endless Space 2 - Untold Tales DLC",
-      "source_title": "Endless Space 2 - Untold Tales DLC (Steam) Giveaway",
-      "type": "DLC",
-      "platforms": "PC, Steam",
-      "description": "Claim your free DLC for Endless Space 2 (limited stock)!",
-      "instructions": "1. Login or create your free Amplitude account.\r\n2. Go to the reward page and link your Steam account.\r\n3. Go back to the reward page and click the button to redeem your reward.",
-      "worth": "$2.99",
-      "published_date": "2026-02-03 12:05:55",
-      "end_date": "N/A",
-      "status": "Active",
-      "delivery": "direct_or_unknown",
-      "content_kind": "unknown_dlc",
-      "gamerpower_url": "https://www.gamerpower.com/endless-space-2-untold-tales-dlc-steam-giveaway",
-      "key_region_status": null,
-      "pre_filter": {
-        "rejected": false,
-        "reason": null
-      },
-      "steam_match": {
-        "appid": 392110,
-        "name": "ENDLESS Space™ 2",
-        "search_match_score": 1.0,
-        "query_used": "Endless Space 2",
-        "lookup_mode": "base_game_fallback",
-        "base_game_query": "Endless Space 2",
-        "matched_product_role": "base_game_only"
-      },
-      "base_game": {
-        "appid": 392110,
-        "name": "ENDLESS Space™ 2",
-        "owned": false
-      },
-      "steam_ru": {
-        "checked": false,
-        "verification": "needs_review",
-        "reason": "base_game_found_but_dlc_appid_unresolved",
-        "base_game_store_metadata": {
-          "appid": 392110,
-          "checked": true,
-          "reachable": true,
-          "verification": "not_free_in_ru",
-          "reason": "ru_final_price:15800",
-          "steam_type": "game",
-          "steam_name": "ENDLESS Space™ 2",
-          "is_free": false,
-          "price_overview": {
-            "currency": "RUB",
-            "initial": 158000,
-            "final": 15800,
-            "discount_percent": 90,
-            "initial_formatted": "1580 руб.",
-            "final_formatted": "158 руб."
-          },
-          "developers": [
-            "AMPLITUDE Studios"
-          ],
-          "publishers": [
-            "AMPLITUDE Studios"
-          ],
-          "genres": [
-            "Strategy"
-          ],
-          "categories": [
-            "Single-player",
-            "Multi-player",
-            "PvP",
-            "Online PvP",
-            "Cross-Platform Multiplayer",
-            "Steam Achievements",
-            "Steam Trading Cards",
-            "Steam Workshop",
-            "Steam Cloud",
-            "Remote Play on Tablet",
-            "Family Sharing"
-          ],
-          "short_description": "ENDLESS Space™ 2 is a Strategic Space Opera, featuring the compelling “just one more turn” gameplay, set in the mysterious ENDLESS Universe™. As the leader of your civilization, will you impose your vision and build the greatest stellar empire?",
-          "dlc": [
-            1523730,
-            1275500,
-            1275570,
-            1275580,
-            1128540,
-            988440,
-            949081,
-            949080,
-            806780,
-            813410,
-            813420,
-            733140,
-            921010,
-            841000,
-            806920,
-            751830,
-            751831,
-            751832,
-            751840,
-            785060,
-            1521000
-          ],
-          "fullgame": null
-        }
-      },
-      "dlc_gate": {
-        "eligible": false,
-        "reason": "base_game_not_owned",
-        "base_appid": 392110
-      },
-      "taste": {
-        "score": 0,
-        "positive_signals": [],
-        "negative_signals": [],
-        "matched_concepts": [],
-        "band": "skip",
-        "explanation": "base game is not owned; DLC has no current use; Steam/GamerPower metadata does not expose enough taste signals yet"
       }
     },
     {
