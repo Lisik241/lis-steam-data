@@ -1,6 +1,6 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-31T11:08:24+00:00",
+  "updated_at_utc": "2027-01-01T11:15:25+00:00",
   "game_count": 90,
   "total_playtime_hours": 1358.9,
   "games": [
@@ -417,8 +417,8 @@
       "name": "Piece and Quiet: A Stained Glass Restoration",
       "playtime_forever_minutes": 140,
       "playtime_forever_hours": 2.3,
-      "playtime_2weeks_minutes": 28,
-      "playtime_2weeks_hours": 0.5
+      "playtime_2weeks_minutes": 5,
+      "playtime_2weeks_hours": 0.1
     },
     {
       "appid": 405640,

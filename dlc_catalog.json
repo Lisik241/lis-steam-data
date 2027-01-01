@@ -1,6 +1,6 @@
 {
   "steamid": "76561199832779057",
-  "updated_at_utc": "2026-12-31T11:08:24+00:00",
+  "updated_at_utc": "2027-01-01T11:15:25+00:00",
   "country_code": "RU",
   "language": "russian",
   "game_count_checked": 90,
@@ -3473,7 +3473,8 @@
             "formatted_initial": "2160 руб.",
             "formatted_final": "1684 руб."
           },
-          "store_details_available": true
+          "store_details_available": true,
+          "metadata_source": "previous_catalog"
         },
         {
           "appid": 3816110,
@@ -3497,7 +3498,8 @@
             "formatted_initial": "2160 руб.",
             "formatted_final": "1684 руб."
           },
-          "store_details_available": true
+          "store_details_available": true,
+          "metadata_source": "previous_catalog"
         }
       ]
     },
@@ -5933,10 +5935,9 @@
     {
       "game_appid": 108600,
       "game_name": "Project Zomboid",
-      "store_details_available": false,
+      "store_details_available": true,
       "dlc_count": 0,
-      "dlc": [],
-      "dlc_data_source": "unavailable"
+      "dlc": []
     },
     {
       "game_appid": 312520,
